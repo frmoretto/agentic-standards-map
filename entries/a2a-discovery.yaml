@@ -5,7 +5,7 @@ kind: work-item
 tier: core
 status: 'A2A registers /.well-known/agent-card.json for a single AgentCard. PR #2240 was merged on 2026-10-21 (23:12 UTC, merge commit 8faec73) into the branch dev-1.1, not into main: at that commit docs/topics/agent-discovery.md calls the well-known URI "A simple option for single-agent deployments." with the limit "One Agent Card per domain.", and heads the next mechanism "AI Catalog Discovery (`/.well-known/ai-catalog.json`)", marked "Preferred" and "the recommended approach for public agents". On main the file does not mention ai-catalog (2026-10-23). Issues #2276 (4 comments, the last of 2026-10-20) and #2248 (no comment), which propose other paths for hosts serving several agents, were open on 2026-10-23.'
 status_as_of: 2026-10-23
-relevance: 'PR #2240, merged into the branch dev-1.1 on 2026-10-21, makes /.well-known/ai-catalog.json the "Preferred" discovery mechanism, and issue #2276 proposes /.well-known/agent-card-list.json for providers serving multiple agents. The documentation (docs/topics/agent-discovery.md on main) says "The current A2A specification does not prescribe a standard API for curated registries."; AI Catalog and Agentic Resource Discovery (ARD) not found in that file (2026-10-03); ai-catalog not found in it on 2026-10-23. darrelmiller wrote on issue #1807 (2026-05-12) "Rather than layering trust information into the AgentCard, we are attempting to use AI Catalog to contain that kind of trust information." HTTP Archive custom-metrics PR #176, merged on 2026-10-07, adds a metric for "/.well-known/agent-card.json" to track its presence and key metadata.'
+relevance: 'PR #2240, merged into the branch dev-1.1 on 2026-10-21, makes /.well-known/ai-catalog.json the "Preferred" discovery mechanism, and issue #2276 proposes /.well-known/agent-card-list.json for providers serving multiple agents. The documentation (docs/topics/agent-discovery.md on main) says "The current A2A specification does not prescribe a standard API for curated registries."; AI Catalog and Agentic Resource Discovery (ARD) not found in that file (2026-10-03); ai-catalog not found in it on 2026-10-23. darrelmiller wrote on issue #1807 (2026-05-12) "Rather than layering trust information into the AgentCard, we are attempting to use AI Catalog to contain that kind of trust information." HTTP Archive custom-metrics PR #176, merged on 2026-10-07, adds a metric for "/.well-known/agent-card.json" to track its presence and key metadata. PR #2378, merged into the branch dev-1.1 on 2026-11-27 (merge commit 9e2d755), recommends that A2A servers serve the public Agent Card at the root of the declared AgentInterface.url, so that a client that already knows that URL gets the card with one HTTP GET (HTTP transport only); the discovery guide on that branch adds this "Agent Endpoint" as the second strategy, between the well-known URI and AI Catalog, and says of it that "This is not a cold-discovery mechanism".'
 committed_next: []
 boundary: 'A maintainer wrote on PR #418 that the A2A working group "will not be building any kind of registry standard".'
 participation: 'The author of this map took part in issue #2276 (two comments, 2026-10-02); see Disclosure.'
@@ -31,6 +31,12 @@ sources:
 - url: https://github.com/HTTPArchive/custom-metrics/pull/176
   read: 2026-10-08
   class: decision
+- url: https://github.com/a2aproject/A2A/pull/2378
+  read: 2026-11-30
+  class: decision
+- url: https://github.com/a2aproject/A2A/blob/9e2d7554272cda668bbd8d0f619840520379d45c/docs/topics/agent-discovery.md
+  read: 2026-11-30
+  class: normative
 - url: https://github.com/frmoretto/agentic-standards-map/issues/8
   read: 2026-10-19
   class: third-party
@@ -43,12 +49,17 @@ overlaps:
 - a2a-core
 seams:
 - S1
-verified: 2026-10-23
+verified: 2026-11-30
 evidence:
-  read: 'On 2026-10-23: PR #2240 (merge, base branch, approvals), docs/topics/agent-discovery.md at merge commit 8faec73 and on main, and the state of issues #2276 and #2248. On 2026-10-19: the AAIF announcement of 2026-08-17, which says A2A "is joining the Agentic AI Foundation (AAIF) as a hosted project". The change was proposed for the map in issue #8 (2026-10-18) by zeroasterisk, who disclosed: "Proposer works at Google (Google contributed A2A to the Linux Foundation and donated AP2 to the FIDO Alliance); member of the AAIF Technical Steering Committee. No commercial interest in this map." On 2026-10-15: issue #2043 (state, comments, last update) and issue #4 of this repository, in which the row was proposed. Repository items read (updated 2026-01-01 to 2026-10-02): discovery threads in full, the rest by keyword search; docs/roadmap.md and agent-discovery.md on main, 2026-10-03.'
+  read: 'On 2026-11-30, through gh: PR #2378 (base dev-1.1, merged 2026-11-27 at 11:35 UTC, merge commit 9e2d755) and its diff (docs/specification.md, docs/topics/agent-discovery.md and the spelling allow list); the quoted sentence is in docs/topics/agent-discovery.md at that commit. On 2026-10-23: PR #2240 (merge, base branch, approvals), docs/topics/agent-discovery.md at merge commit 8faec73 and on main, and the state of issues #2276 and #2248. On 2026-10-19: the AAIF announcement of 2026-08-17, which says A2A "is joining the Agentic AI Foundation (AAIF) as a hosted project". The change was proposed for the map in issue #8 (2026-10-18) by zeroasterisk, who disclosed: "Proposer works at Google (Google contributed A2A to the Linux Foundation and donated AP2 to the FIDO Alliance); member of the AAIF Technical Steering Committee. No commercial interest in this map." On 2026-10-15: issue #2043 (state, comments, last update) and issue #4 of this repository, in which the row was proposed. Repository items read (updated 2026-01-01 to 2026-10-02): discovery threads in full, the rest by keyword search; docs/roadmap.md and agent-discovery.md on main, 2026-10-03.'
   not_read: 'Technical Steering Committee (TSC) minutes and recordings, the diff of PR #2240, the Discord, long identity threads, replies on #2276 after 2026-10-02 (none found: the thread has three comments, the last of 2026-10-02).'
   not_found: 'On 2026-10-13 (main at commit 7c861a5): the state, comment count and last update of PR #2240 and issues #2276 and #2248, the latest release (v1.0.1, 2026-05-28), docs/topics/agent-discovery.md (the quoted sentence present; AI Catalog not found in it) and the history of GOVERNANCE.md (last change 2026-08-25). Not found in roadmap.md: discovery.'
 open_proposals:
+- what: 'PR #2378: recommend serving the Agent Card at the root of the agent endpoint (AgentInterface.url) for discovery (base dev-1.1); merged into dev-1.1 on 2026-11-27.'
+  author: a participant
+  date: 2026-10-21
+  state: merged
+  url: https://github.com/a2aproject/A2A/pull/2378
 - what: 'PR #2240: /.well-known/ai-catalog.json as the Preferred discovery mechanism (base dev-1.1); merged into dev-1.1 on 2026-10-21, not into main.'
   author: a participant
   date: 2026-09-16

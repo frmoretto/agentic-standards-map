@@ -65,6 +65,37 @@ Archive copies: snapshots of the cited sources were requested on 2026-10-14 from
 
 **Changelog.**
 
+**1.7 (2026-11-30).** One entry added (`kya-os`); corrections and additions to the living version. Facts dated after Friday 2026-11-27 are deferred to 1.8, except corrections of the state of a source already cited and contributions of the author of this map.
+
+IETF, read again on the datatracker on 2026-11-30:
+
+- `ietf-aipref`: the minutes of the two IETF 127 sessions (posted 2026-11-23): two issues on the attachment draft closed, a design team on attaching preferences in robots.txt, three options for the AI Use category discussed; pull requests #252, #253 and #262 merged, #258 and #260 open.
+- `ietf-vcon`: the minutes of the IETF 127 session (posted 2026-11-24): the recharter to go forward with the privacy section restored, the adoption of two drafts to be taken to the list, an interim in December with no date.
+- `ietf-webbotauth`: draft-suresh-webbotauth-verification-outcome-00 and an implementation report of httpsig-protocol-01 posted to the list by its author (2026-11-21); draft-mckenna-webbotauth-collection-attestation-03.
+- `ietf-audit`, `ietf-dnsaid`, `ietf-dawn`, `ietf-wimse-aims`, `mcp-server-card`: new revisions of cited drafts (sharif -11, gruszka -12, mih-scitt -06, shankarlingam -03, zhang-dawn -10, zambo-aer1-wimse-mapping -03).
+
+Additions:
+
+- `kya-os`: new entry (context), the KYA-OS specification 1.0.0 kept in the repository of the DIF Trusted AI Agents Working Group, with its Entity Card profile and MCP binding; `dif-trusted-ai-agents` read again.
+- `ucp`: the census of 2026-11-28 by Kin Lane in Discussion #867 (562 hosts serving a UCP profile, by platform; Wix from 205 hosts on 1 November to 21), included one day after the Friday cut-off, as announced in Discussion #867; the EU-law proposals #1132 to #1139 among the open proposals; issue #1159 on a media type for UCP profiles.
+- `a2a-discovery`: pull request #2378 (the Agent Card at the root of the agent endpoint), merged into the branch dev-1.1 on 2026-11-27.
+- `lf-ai-catalog`: release v0.9.0, the release candidate for 1.0 (2026-11-22).
+- `aaif-wg-agentic-commerce`: a further Capability Map input among the open proposals.
+- Seams: in S1, the missing media type of a UCP profile; in S3, a note on who answers for an agent (ARIA, ODIS, APS, NTI-1, KYA-OS) and on spending limits as an attribute of a delegation; the seams are still four.
+- Disclosure: contributions of the author of this map from 2026-11-19 to 2026-11-30, among them an intervention recorded in the AIPREF minutes and a source check of the mappings of the W3C AI KR trust record.
+
+Corrections:
+
+- gs1-conformant-resolver: 400 case and linkType selection restored from the 1.2.1 text.
+- Calendar: the 60-day window moved to 2026-11-30.
+
+Deferred to 1.8:
+
+- Facts dated after 2026-11-27 that were not announced for this version, among them a comment of 2026-11-30 on UCP issue #1159 and later UCP, WIMSE and agentproto threads.
+- draft-craig-oauth-rar-payment-mandates and draft-nandakumar-agentproto-pace-authz; UCP Discussion #1130.
+- Agent Name Service, WooCommerce pull request #70510, UCP pull request #1121, the membership of the Shopping Tech Council, AAIF identity and trust issue #13 and project proposals #72 and #73, the TPAC item of w3c-ai-agent-protocol-cg, a numbered seam for stopping an agent.
+- Changes of sources reported by the weekly freshness check and not yet qualified.
+
 **1.6 (2026-11-23).** One entry added (`oidf-aauth`); corrections and additions to the living version. Facts dated after Friday 2026-11-20 are deferred to 1.7, except corrections of the state of a source already cited (among them the minutes of IETF 127 posted after the meeting) and contributions of the author of this map.
 
 IETF 127 (14 to 20 November 2026), read again on the datatracker on 2026-11-23:

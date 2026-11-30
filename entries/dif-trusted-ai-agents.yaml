@@ -3,15 +3,15 @@ name: DIF Trusted AI Agents Working Group
 org: Linux Foundation
 kind: venue
 tier: context
-status: Active; Delegated Authority and KYA-OS task forces; weekly meetings.
-status_as_of: 2026-10-13
-relevance: The group defines "an opinionated, interoperable stack to enable trustworthy, privacy-preserving, and secure AI agents"; KYA-OS (donated by Vouched, March 2026) covers agent identity and delegation with DIDs and VCs.
+status: 'Active: the page lists weekly working group syncs and two task forces with weekly meetings, Delegated Authority and KYA-OS, and says participation requires DIF membership. Among its specs and projects it lists the repository kya-os-mcp, described as the KYA-OS MCP protocol reference implementation, beside a report on delegated authority, its threat model, a report on governing delegated authority and the group''s own repositories (read 2026-11-30).'
+status_as_of: 2026-11-30
+relevance: The group defines "an opinionated, interoperable stack to enable trustworthy, privacy-preserving, and secure AI agents"; DIF's post of 2026-04-22 announces that the framework Vouched donated in March 2026 advances under the new name Know Your Agent Operating System (KYA-OS), developed through the group's KYA-OS Task Force, and KYA-OS covers agent identity and delegation with DIDs and VCs (see kya-os).
 sources:
 - url: https://identity.foundation/working-groups/trusted-agents.html
-  read: 2026-10-13
+  read: 2026-11-30
   class: normative
 - url: https://blog.identity.foundation/kya-os/
-  read: 2026-10-02
+  read: 2026-11-30
   class: statement
 - url: https://identity.foundation/faq/
   read: 2026-10-15
@@ -22,8 +22,9 @@ sources:
 overlaps:
 - ietf-webbotauth
 - kyapay
-verified: 2026-10-15
+- kya-os
+verified: 2026-11-30
 evidence:
-  read: 'On 2026-10-13: the working group page (the Delegated Authority and KYA-OS task forces listed, with a meeting schedule; the blog post was not read again). The working group page and the KYA-OS blog post, read 2026-10-02. On 2026-10-15: the FAQ of identity.foundation (the parent organisation of DIF) and the Project Charter and Membership Agreement of DIF, version 4.0.3 (its formal name and legal form), for the value of org.'
-  not_read: Overlaps are inferred from topic.
-  not_found: 'Not found in the working group page, 2026-10-02: discovery, commerce, merchants, products, catalogs.'
+  read: 'On 2026-11-30: the working group page in full (scope, documentation links, the meeting schedule with the working group syncs and the Delegated Authority and KYA-OS task forces, the membership requirement, the repositories listed under specs and projects, chairs, licensing) and the KYA-OS blog post of 2026-04-22 in full, read again for this entry and for kya-os. Status as written in version 1.6 (readings of 2026-10-13), kept here as the record of earlier readings; the status above replaces it: "Active; Delegated Authority and KYA-OS task forces; weekly meetings." On 2026-10-13: the working group page (the Delegated Authority and KYA-OS task forces listed, with a meeting schedule; the blog post was not read again). The working group page and the KYA-OS blog post, read 2026-10-02. On 2026-10-15: the FAQ of identity.foundation (the parent organisation of DIF) and the Project Charter and Membership Agreement of DIF, version 4.0.3 (its formal name and legal form), for the value of org.'
+  not_read: The charter and operating addendum (PDF) linked from the page, the mailing list and the meeting recordings were not read. Overlaps are inferred from topic.
+  not_found: 'Not found in the working group page, 2026-10-02 and again 2026-11-30 outside the site navigation: discovery, commerce, merchants, products, catalogs.'
