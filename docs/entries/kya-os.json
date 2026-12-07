@@ -4,9 +4,9 @@
  "org": "Linux Foundation",
  "kind": "specification",
  "tier": "context",
- "status": "The KYA-OS Protocol Specification 1.0.0 (SPEC.md, status Stable), the Entity Card profile 1.1 and the MCP extension binding 1.0.0-draft are kept in the DIF repository decentralized-identity/kya-os-mcp, whose GOVERNANCE.md names one maintainer, the editor of the specifications, and says that specification decisions are made in the working group and implementation decisions in the repository; Vouched and DIF announced the release of specification v1.0.0 on 2026-07-29, and the reference library @kya-os/mcp is at 1.26.0 (package.json and an annotated tag of 2026-11-20 on main; the latest GitHub release object is v1.25.0 of 2026-11-18). SPEC.md and SPEC-ENTITY-CARD.md describe the specification as ratified as a DIF standard by the Trusted AI Agents Working Group (SPEC-ENTITY-CARD.md names two of its primitives, the entity type axis and the client_id to did:web binding, with their conformance vectors, as the ratified part, and the rest as reference implementation), and GOVERNANCE.md says the specification was donated to that group and \"ratified there as a DIF standard\"; the working group page lists the repository among its active work items, describing it as a protocol reference implementation, and DIF's blog post of 2026-04-22 says \"KYA-OS is being developed as a starting point for community co-development\" (read 2026-11-30).",
- "status_as_of": "2026-11-30",
- "relevance": "SPEC.md 1.0.0 gives agents DIDs (implementations must support did:key and did:web), expresses delegation as a chain of W3C Verifiable Credentials rooted at a Responsible Party, which it distinguishes from the Principal, the immediate delegator, with CRISP constraints (scopes, audience, time bounds, and a budget whose unit may be USD, capped for all time or within rolling or fixed windows), cascading revocation through status lists, and signed detached proofs binding request and response for audit; AUDITABILITY.md adds a recorder, checkpoint and replay-bundle protocol with assurance profiles. The Entity Card profile types each entity (entityType mcp, agent, client, verifier or human), projects one card onto MCP server.json and catalog.json _meta, an A2A AgentExtension and NANDA AgentFacts, uses CIMD as its on-ramp, and defines a per-request holder-of-key proof with an optional RFC 9421 sibling signature that, according to the profile, a stock RFC 9421 verifier such as Cloudflare Web Bot Auth verifies; commerce enters through the budget constraints and the MaxAmount caveat with a currency, and DIF's blog post reports early demonstrations of verified agents completing purchases for consumers. The same post says the framework is developed through the KYA-OS Task Force, which the working group page lists with a weekly meeting; the Vouched announcement says the DIF Executive Director now owns the specification.",
+ "status": "The KYA-OS Protocol Specification 1.0.0 (SPEC.md, status Stable), the Entity Card profile 1.1 and the MCP extension binding 1.0.0-draft are kept in the DIF repository decentralized-identity/kya-os-mcp, whose GOVERNANCE.md names one maintainer, the editor of the specifications, and says that specification decisions are made in the working group and implementation decisions in the repository; Vouched and DIF announced the release of specification v1.0.0 on 2026-07-29, and the reference library @kya-os/mcp is at 1.27.0 (package.json, and the tag and GitHub release v1.27.0 of 2026-12-03). SPEC.md and SPEC-ENTITY-CARD.md describe the specification as ratified as a DIF standard by the Trusted AI Agents Working Group (SPEC-ENTITY-CARD.md names two of its primitives, the entity type axis and the client_id to did:web binding, with their conformance vectors, as the ratified part, and the rest as reference implementation), and GOVERNANCE.md says the specification was donated to that group and \"ratified there as a DIF standard\"; SPEC-CHANGES.md, added on 2026-12-04, says KYA-OS v1 was ratified by that group \"on the specification text released in 1.12.0\", and lists every later edit to the specifications with its approval: the working group, a maintainer under GOVERNANCE.md, or pending before the working group (read 2026-12-07); the working group page lists the repository among its active work items, describing it as a protocol reference implementation, and DIF's blog post of 2026-04-22 says \"KYA-OS is being developed as a starting point for community co-development\" (read 2026-11-30).",
+ "status_as_of": "2026-12-07",
+ "relevance": "SPEC.md 1.0.0 gives agents DIDs (implementations must support did:key and did:web), expresses delegation as a chain of W3C Verifiable Credentials rooted at a Responsible Party, which it distinguishes from the Principal, the immediate delegator, with CRISP constraints (scopes, audience, time bounds, and a budget whose unit may be USD, capped for all time or within rolling or fixed windows), cascading revocation through status lists, and signed detached proofs binding request and response for audit; AUDITABILITY.md adds a recorder, checkpoint and replay-bundle protocol with assurance profiles. The Entity Card profile types each entity (entityType mcp, agent, client, verifier or human), projects one card onto MCP server.json and catalog.json _meta, an A2A AgentExtension and NANDA AgentFacts, uses CIMD as its on-ramp, and defines a per-request holder-of-key proof with an optional RFC 9421 sibling signature that, according to the profile, a stock RFC 9421 verifier such as Cloudflare Web Bot Auth verifies; commerce enters through the budget constraints and the MaxAmount caveat with a currency, and DIF's blog post reports early demonstrations of verified agents completing purchases for consumers. The same post says the framework is developed through the KYA-OS Task Force, which the working group page lists with a weekly meeting; the Vouched announcement says the DIF Executive Director now owns the specification. Discovery and records, in SPEC.md at commit f6db822 of 2026-12-04 (read 2026-12-07): section 10 says a server SHOULD expose /.well-known/mcp, whose normative shape is schemas/well-known-mcpi.json, with version, serverDid and endpoints required and capabilities, clockSkewSeconds, publicKeys and statusListCredential optional, and SPEC-MCP-EXTENSION.md (section 3.4) says this document advertises out of band what server/discover advertises within MCP; section 7 has the server sign a detached proof over the hash of the request and, where there is a response body, of the response, with an outcome (allowed, denied, step_up_required or needs_authorization; absent means allowed) and, where the producer signs them, the reference of the delegation credential presented and the digest of the chain it evaluated (section 7.8; the reference server of this release signs neither), a holder's request proof names the presented credential by its digest in the protected header, and section 15.3 has the one authoritative recorder of a ledger epoch return a signed append receipt for each audit event.",
  "committed_next": [
   {
    "what": "Changes SPEC.md assigns to version 2.0.0: the legacy requestHash shapes and the legacy encodedList forms are removed, a status list shorter than the minimum length is refused, a request proof that names no credential is refused, and every re-delegation must state its parent's digest.",
@@ -54,8 +54,38 @@
    "class": "statement"
   },
   {
-   "url": "https://github.com/decentralized-identity/kya-os-mcp/blob/ffe1810/package.json",
-   "read": "2026-11-30",
+   "url": "https://github.com/decentralized-identity/kya-os-mcp/blob/f6db822/SPEC.md",
+   "read": "2026-12-07",
+   "class": "normative"
+  },
+  {
+   "url": "https://github.com/decentralized-identity/kya-os-mcp/blob/f6db822/schemas/well-known-mcpi.json",
+   "read": "2026-12-07",
+   "class": "normative"
+  },
+  {
+   "url": "https://github.com/decentralized-identity/kya-os-mcp/blob/f6db822/SPEC-MCP-EXTENSION.md",
+   "read": "2026-12-07",
+   "class": "normative"
+  },
+  {
+   "url": "https://github.com/decentralized-identity/kya-os-mcp/blob/f6db822/SPEC-CHANGES.md",
+   "read": "2026-12-07",
+   "class": "statement"
+  },
+  {
+   "url": "https://github.com/decentralized-identity/kya-os-mcp/blob/v1.27.0/package.json",
+   "read": "2026-12-07",
+   "class": "statement"
+  },
+  {
+   "url": "https://github.com/decentralized-identity/kya-os-mcp/releases/tag/v1.27.0",
+   "read": "2026-12-07",
+   "class": "statement"
+  },
+  {
+   "url": "https://www.kya-os.org/",
+   "read": "2026-12-07",
    "class": "statement"
   },
   {
@@ -84,15 +114,17 @@
   "mcp-server-card"
  ],
  "seams": [
-  "S3"
+  "S1",
+  "S3",
+  "S4"
  ],
- "verified": "2026-11-30",
+ "verified": "2026-12-07",
  "evidence": {
-  "read": "On 2026-11-30:, the six files SPEC.md (version 1.0.0), SPEC-ENTITY-CARD.md (version 1.1), SPEC-MCP-EXTENSION.md (version 1.0.0-draft), AUDITABILITY.md, CONFORMANCE.md (version 1.13.0 of that document) and GOVERNANCE.md of decentralized-identity/kya-os-mcp, each in full, at commit ffe1810c27f5da5583627b8705b89d9e898e6581 of 2026-11-20, the head of main on 2026-11-30; package.json at the same commit (name @kya-os/mcp, version 1.26.0, licence MIT); the tag v1.26.0 (annotated, dated 2026-11-20, pointing to that commit), the list of GitHub releases (latest v1.25.0 of 2026-11-18, none for v1.26.0) and the repository metadata (created 2026-03-10, licence MIT). On 2026-11-30, in full: the DIF Trusted AI Agents Working Group page; the DIF blog post of 2026-04-22 on the renaming of the framework to KYA-OS; the Vouched page of the announcement dated 2026-07-29 (page metadata: published 2026-07-29, modified 2026-08-20), found in the sitemap of www.vouched.id. The DIF blog post links to vouched.id and vouched.id/know-your-agent, not to the announcement.",
-  "not_read": "The schemas, the conformance vectors, submission/decentralized-authority.md, UPGRADING.md, the README and the code of the repository; its issues and pull requests (issue 184, cited in SPEC.md, included); the npm registry; the working group charter and operating addendum (PDF) linked from the DIF page; the Business Wire original of the announcement, which the Vouched page names as its first place of publication; kya-os.org; the working group's mailing list and meeting recordings.",
-  "not_found": "A DIF record of a ratification vote was not found on the three web pages read on 2026-11-30, and DIF's governance pages were not read. The string ratif occurs in SPEC.md, SPEC-ENTITY-CARD.md and GOVERNANCE.md; not found on the working group page, the DIF blog post or the Vouched page (searched 2026-11-30); the entry reports each presentation as its source gives it and draws no conclusion."
+  "read": "On 2026-11-30:, the six files SPEC.md (version 1.0.0), SPEC-ENTITY-CARD.md (version 1.1), SPEC-MCP-EXTENSION.md (version 1.0.0-draft), AUDITABILITY.md, CONFORMANCE.md (version 1.13.0 of that document) and GOVERNANCE.md of decentralized-identity/kya-os-mcp, each in full, at commit ffe1810c27f5da5583627b8705b89d9e898e6581 of 2026-11-20, the head of main on 2026-11-30; package.json at the same commit (name @kya-os/mcp, version 1.26.0, licence MIT); the tag v1.26.0 (annotated, dated 2026-11-20, pointing to that commit), the list of GitHub releases (latest v1.25.0 of 2026-11-18, none for v1.26.0) and the repository metadata (created 2026-03-10, licence MIT). On 2026-11-30, in full: the DIF Trusted AI Agents Working Group page; the DIF blog post of 2026-04-22 on the renaming of the framework to KYA-OS; the Vouched page of the announcement dated 2026-07-29 (page metadata: published 2026-07-29, modified 2026-08-20), found in the sitemap of www.vouched.id. The DIF blog post links to vouched.id and vouched.id/know-your-agent, not to the announcement. On 2026-12-07:, at commit f6db8221caab95c419aca5a6085f125e0f1a575a (the merge of PR #360 on 2026-12-04, the last commit on the first-parent line of main dated 2026-12-04; PR #357 and PR #361 were merged on 2026-12-05 and are not in it): SPEC-CHANGES.md in full; in SPEC.md, the header and Status, sections 7 (7.1 to 7.8), 10 and 15.3 in full; schemas/well-known-mcpi.json in full; in SPEC-MCP-EXTENSION.md, the header and sections 3.4 and 9; package.json at the tag v1.27.0 (version 1.27.0); the tag v1.27.0 (annotated, dated 2026-12-03, pointing to the merge of the release pull request) and its GitHub release (published 2026-12-03); the list of releases (latest v1.27.0). The home page of www.kya-os.org, in the copy saved on 2026-12-07 by the project's fetcher, which links its label \"spec v1.0.0 · DIF standard\" to SPEC.md on main.",
+  "not_read": "The schemas other than schemas/well-known-mcpi.json, the conformance vectors, submission/decentralized-authority.md, UPGRADING.md, SPEC-AUDIT-READ.md, the README and the code of the repository; its issues and pull requests (issue 184, cited in SPEC.md, included); the sections of SPEC.md at f6db822 not listed under read; the npm registry (not reachable with the map's checker on 2026-12-07); the working group charter and operating addendum (PDF) linked from the DIF page; the Business Wire original of the announcement, which the Vouched page names as its first place of publication (not reachable on 2026-12-07); the pages of kya-os.org other than the home page; the files of kya-os-schema and delegated-authority-evaluations named under not_found; the working group's mailing list and meeting recordings; DIF's governance pages.",
+  "not_found": "The string ratif occurs in SPEC.md, SPEC-ENTITY-CARD.md and GOVERNANCE.md; not found on the working group page, the DIF blog post or the Vouched page (searched 2026-11-30); the entry reports each presentation as its source gives it and draws no conclusion."
  },
  "url": "https://frmoretto.github.io/agentic-standards-map/entries/kya-os.html",
- "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/ecb660d80cb40b40a7917e6a2457109e57071232/entries/kya-os.yaml",
+ "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/2f145ac47f1b00ae01a29924d0658d3f8b9f2a90/entries/kya-os.yaml",
  "licence": "https://creativecommons.org/licenses/by/4.0/"
 }

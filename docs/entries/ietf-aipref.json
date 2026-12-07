@@ -7,9 +7,16 @@
  "status": "Minutes of both IETF 127 sessions were posted on the datatracker (minutes-127-aipref-00, last updated 2026-11-23). On 16 November two issues on the attachment draft were closed (#223, #166), the chairs asked Kevin Kelley to coordinate a design team on attaching preferences in robots.txt, and draft-kelley-aipref-training-preference-signal was presented for questions, with no adoption decision. On 19 November the session agreed to merge PR #252 (acquisition and use), which was merged that day together with #253 and #262; for issue #249 a table of three options for the AI Use category was presented, and several participants favoured exploring the third (AI Use plus a user-directed category). PR #258 remains open (last updated 2026-11-28), as does #260. The WG drafts are unchanged on the datatracker on 2026-11-30 (vocabulary -08 of 2026-09-14, attachment -05 of 2026-08-19).",
  "status_as_of": "2026-11-30",
  "relevance": "The Working Group (WG) develops building blocks to express preferences about how content is collected and processed for AI model development, deployment and use, and the draft W3C Agentic Web charter lists it for coordination. For a seller, the vocabulary is the layer in which a publisher states what automated systems may do with its content. The editor copy of the vocabulary draft (main branch of ietf-wg-aipref/drafts, read 2026-10-03) has a section AI Use that reads \"where the asset is not directly provided by the user.\" with a note that issue 249 asks whether referencing an asset by URL counts as direct.",
- "committed_next": [],
+ "committed_next": [
+  {
+   "what": "Interim meetings in February 2027: eight sessions from 2027-02-01 to 2027-02-04, two a day, 00:15 to 03:30 and 03:30 to 07:30 UTC (datatracker, future meetings interim-2027-aipref-02 to interim-2027-aipref-09, read 2026-12-07; announced by the IESG Secretary on the ai-control list on 2026-12-02).",
+   "when": "2027-02-01",
+   "source": "https://datatracker.ietf.org/group/aipref/meetings/",
+   "class": "decision"
+  }
+ ],
  "boundary": "A participant wrote on 2026-08-26 that caching of any form was agreed to be an implementation detail outside the document.",
- "participation": "The author of this map commented on pull requests #254, #258 and #260 and issue #249 of the working group repository and opened issue #263; at the IETF 127 session of 2026-11-19, according to the minutes, he said that as a publisher he could support the third option for issue #249 only if user-directed use is defined by the access the user already has, not by format (a URL or the bytes); see Disclosure.",
+ "participation": "The author of this map commented on pull requests #254, #258 (most recently on 2026-12-02) and #260 and issue #249 of the working group repository and opened issue #263; at the IETF 127 session of 2026-11-19, according to the minutes, he said that as a publisher he could support the third option for issue #249 only if user-directed use is defined by the access the user already has, not by format (a URL or the bytes); see Disclosure.",
  "sources": [
   {
    "url": "https://datatracker.ietf.org/wg/aipref/about/",
@@ -62,7 +69,7 @@
   },
   {
    "url": "https://github.com/ietf-wg-aipref/drafts/pull/258",
-   "read": "2026-11-30",
+   "read": "2026-12-07",
    "class": "third-party"
   },
   {
@@ -71,15 +78,25 @@
    "class": "third-party"
   },
   {
+   "url": "https://datatracker.ietf.org/group/aipref/meetings/",
+   "read": "2026-12-07",
+   "class": "decision"
+  },
+  {
+   "url": "https://mailarchive.ietf.org/arch/browse/static/ai-control/2026-12/",
+   "read": "2026-12-07",
+   "class": "decision"
+  },
+  {
    "url": "https://mailarchive.ietf.org/arch/msg/ai-control/A63f3A3k2a9GjhEtOy7J56aUorM",
    "archived": "https://web.archive.org/web/20261014071757/https://mailarchive.ietf.org/arch/msg/ai-control/A63f3A3k2a9GjhEtOy7J56aUorM",
    "read": "2026-10-03",
    "class": "third-party"
   }
  ],
- "verified": "2026-11-30",
+ "verified": "2026-12-07",
  "evidence": {
-  "read": "On 2026-11-30: the minutes of the two IETF 127 sessions (minutes-127-aipref-00, last updated 2026-11-23, paraphrased only); pull requests #252, #253, #258, #260 and #262 and issues #166, #223, #249 and #263 of ietf-wg-aipref/drafts (state, merge, close and update times; GitHub API); the datatracker API records of draft-ietf-aipref-vocab and draft-ietf-aipref-attach and the history page of the vocabulary draft. The API gives -08 the time 2026-09-14 06:18:02 UTC; the history page shows the date 2026-09-13 with the full time 2026-09-13 23:18:02 -0700, the same instant in Pacific time, so 2026-09-14 (UTC) is kept and is not an error. The minutes mention a planned interim meeting without a date; it is not entered. Status as written in version 1.6 (readings of 2026-11-23), kept here as the record of earlier readings; the status above replaces it: Both IETF 127 sessions were held, on 2026-11-16 (attachment draft) and 2026-11-19 (vocabulary draft), according to the agenda agenda-127-aipref-01 and the session recordings on the datatracker; no minutes were posted there by 2026-11-23, so their outcome is not reported here. The WG drafts are unchanged on the datatracker on 2026-11-23 (vocabulary -08 of 2026-09-14, attachment -05 of 2026-08-19), and on 2026-11-19 the editor merged three pull requests into the editor copy of the vocabulary draft: #252 says that preferences apply to how assets are used, not to how they are obtained, #253 that preferences are retained when assets are altered before use, including embeddings and excerpts, closing issue #246 on derived forms, and #262 removes the note linking issue 245, as decided in the discussion in San Francisco according to its description (GitHub, read 2026-11-23). On 2026-11-23: the IETF 127 agenda of the group (agenda-127-aipref-01), the datatracker list of minutes, recordings and slides for the two sessions (no minutes), the datatracker records of the two WG drafts, of draft-kelley-aipref-training-preference-signal and of draft-ovalles-ai-terms, the subjects of the ai-control list date index for November 2026 (no interim announcement), pull requests #252, #253, #259 and #262 and issue #246 of ietf-wg-aipref/drafts (state, merge times, descriptions) and draft-ietf-aipref-vocab.md on main at dabaa95, by keyword (GitHub API); the AI Use sentence quoted in the relevance is still on main. On 2026-10-13: the datatracker records of draft-ietf-aipref-vocab and draft-ietf-aipref-attach. ai-control list, 2026-08-01 to 2026-09-30 (137 messages, read without quoted replies); datatracker history of draft-ietf-aipref-vocab; editor copy of the vocabulary and attach drafts, by keyword. Status as written in version 1.5, kept verbatim as the record of earlier readings: The vocabulary draft is at -08 (2026-09-13 in the datatracker history) and the attach draft was last seen at -05 (2026-08-19). A virtual interim meeting is announced for 2026-10-21. On 2026-10-13 the datatracker record gives revision 08 of the vocabulary draft (time 2026-09-14 06:18 UTC) and revision 05 of the attach draft (2026-08-19), no later revision; the interim announcement was not rechecked.",
+  "read": "On 2026-12-07: the future meetings of the group on the datatracker (interim-2027-aipref-02 to interim-2027-aipref-09, dates and UTC times), the subjects, senders and dates of the static date index of the ai-control list for December 2026 (eight interim announcements by the IESG Secretary of 2026-12-02; bodies not read, so the place of the meetings is not stated), and the state of pull request #258 (still open, last updated 2026-12-03; gh) with the comment of the author of this map of 2026-12-02. The status was not changed and rests on the readings of 2026-11-30. On 2026-11-30: the minutes of the two IETF 127 sessions (minutes-127-aipref-00, last updated 2026-11-23, paraphrased only); pull requests #252, #253, #258, #260 and #262 and issues #166, #223, #249 and #263 of ietf-wg-aipref/drafts (state, merge, close and update times; GitHub API); the datatracker API records of draft-ietf-aipref-vocab and draft-ietf-aipref-attach and the history page of the vocabulary draft. The API gives -08 the time 2026-09-14 06:18:02 UTC; the history page shows the date 2026-09-13 with the full time 2026-09-13 23:18:02 -0700, the same instant in Pacific time, so 2026-09-14 (UTC) is kept and is not an error. The minutes mention a planned interim meeting without a date; it is not entered. Status as written in version 1.6 (readings of 2026-11-23), kept here as the record of earlier readings; the status above replaces it: Both IETF 127 sessions were held, on 2026-11-16 (attachment draft) and 2026-11-19 (vocabulary draft), according to the agenda agenda-127-aipref-01 and the session recordings on the datatracker; no minutes were posted there by 2026-11-23, so their outcome is not reported here. The WG drafts are unchanged on the datatracker on 2026-11-23 (vocabulary -08 of 2026-09-14, attachment -05 of 2026-08-19), and on 2026-11-19 the editor merged three pull requests into the editor copy of the vocabulary draft: #252 says that preferences apply to how assets are used, not to how they are obtained, #253 that preferences are retained when assets are altered before use, including embeddings and excerpts, closing issue #246 on derived forms, and #262 removes the note linking issue 245, as decided in the discussion in San Francisco according to its description (GitHub, read 2026-11-23). On 2026-11-23: the IETF 127 agenda of the group (agenda-127-aipref-01), the datatracker list of minutes, recordings and slides for the two sessions (no minutes), the datatracker records of the two WG drafts, of draft-kelley-aipref-training-preference-signal and of draft-ovalles-ai-terms, the subjects of the ai-control list date index for November 2026 (no interim announcement), pull requests #252, #253, #259 and #262 and issue #246 of ietf-wg-aipref/drafts (state, merge times, descriptions) and draft-ietf-aipref-vocab.md on main at dabaa95, by keyword (GitHub API); the AI Use sentence quoted in the relevance is still on main. On 2026-10-13: the datatracker records of draft-ietf-aipref-vocab and draft-ietf-aipref-attach. ai-control list, 2026-08-01 to 2026-09-30 (137 messages, read without quoted replies); datatracker history of draft-ietf-aipref-vocab; editor copy of the vocabulary and attach drafts, by keyword. Status as written in version 1.5, kept verbatim as the record of earlier readings: The vocabulary draft is at -08 (2026-09-13 in the datatracker history) and the attach draft was last seen at -05 (2026-08-19). A virtual interim meeting is announced for 2026-10-21. On 2026-10-13 the datatracker record gives revision 08 of the vocabulary draft (time 2026-09-14 06:18 UTC) and revision 05 of the attach draft (2026-08-19), no later revision; the interim announcement was not rechecked.",
   "not_read": "Posted text of -08, WG milestones page, August interim minutes, repository issues and pull requests other than those named, use-case wiki; slides and recordings of the IETF 127 sessions; the texts of the individual drafts in the open proposals beyond their datatracker records and abstracts.",
   "not_found": "Not found in the ai-control list, 2026-08-01 to 2026-09-30: commerce, merchant, checkout, Know Your Agent (KYA), know your agent, minors, buyer age."
  },
@@ -108,6 +125,6 @@
   }
  ],
  "url": "https://frmoretto.github.io/agentic-standards-map/entries/ietf-aipref.html",
- "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/ecb660d80cb40b40a7917e6a2457109e57071232/entries/ietf-aipref.yaml",
+ "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/2f145ac47f1b00ae01a29924d0658d3f8b9f2a90/entries/ietf-aipref.yaml",
  "licence": "https://creativecommons.org/licenses/by/4.0/"
 }
