@@ -13,11 +13,14 @@ sources:
 - url: https://w3c.github.io/charter-drafts/2026/agenticweb-wg.html
   read: 2026-10-02
   class: normative
+- url: https://github.com/w3c/charter-drafts/blob/933ae84c140e08c1c35b0661deb45f3a55086b65/2026/agenticweb-wg.html
+  read: 2026-12-07
+  class: normative
 overlaps:
 - w3c-agenticweb-wg
 - ietf-aipref
-verified: 2026-10-13
+verified: 2026-12-07
 evidence:
-  read: 'On 2026-10-13: the chairs listed on the W3C group data and the October 2026 index of public-a2wf (404). Group page read on 2026-10-02; public-a2wf (one message, 2026-09-15) read on 2026-10-03.'
-  not_read: Relation to the exclusion of "Agent to Server communications" in the draft Agentic Web charter.
+  read: 'On 2026-12-07: the draft Agentic Web charter at f8dcbd6 and at 933ae84 (2026-12-04), and the patches of the merge commits of PRs #932, #950 and #965 (GitHub API). PR #932 (merged 2026-11-23) renamed the exclusion "Agent to Server communications" to agent-specific protocols for server communication, and PR #950 (merged 2026-11-30) added "such as the Model Context Protocol and its transports"; at 933ae84 the list also excludes agents that act on the Web without a user agent. PR #965 (merged 2026-11-30) added the Autonomous Agents on the Web Community Group to the coordination list, a group other than this one. The charter does not name this group at f8dcbd6 or at 933ae84, and says nothing on how the exclusion relates to it. On 2026-10-13: the chairs listed on the W3C group data and the October 2026 index of public-a2wf (404). Group page read on 2026-10-02; public-a2wf (one message, 2026-09-15) read on 2026-10-03.'
+  not_read: Statements of this group on the Agentic Web charter; the group page and public-a2wf after 2026-10-13.
   not_found: 'Not found on 2026-10-03: a deliverable, repository, charter or meeting of the group.'

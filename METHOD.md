@@ -65,6 +65,37 @@ Archive copies: snapshots of the cited sources were requested on 2026-10-14 from
 
 **Changelog.**
 
+**1.8 (2026-12-07).** No entry added; corrections and additions to the living version. Facts dated after Friday 2026-12-04 are deferred to 1.9, except corrections of the state of a source already cited and contributions of the author of this map.
+
+IETF, read on the datatracker and in the public date indexes of the lists on 2026-12-07:
+
+- `ietf-agentproto`: draft-nassar-agentproto-trail-00 (TRAIL) read; the first virtual interim meeting, on 2026-12-16; pull request #87 of the use cases and requirements draft merged (2026-12-03).
+- `ietf-aipref`: interim meetings from 2027-02-01 to 2027-02-04, in eight sessions.
+- `ietf-wimse-aims`: a call for adoption of the Workload Authorization Grant on the WIMSE list (2026-11-30) and of the OAuth Actor Profile for Delegation on the OAuth list (2026-12-03).
+- `ietf-webbotauth`: a second implementation report of httpsig-protocol-01 (2026-11-24) and an interop round against the current protocol draft (2026-12-04); pull request #22 of the crawler best practices merged (2026-12-03).
+- `ietf-dawn`: draft-farrel-dawn-discovery-context-00 among the open proposals.
+- `ietf-audit`, `ietf-dnsaid`, `mcp-server-card`, `ietf-vcon`, `ietf-dawn`, `ietf-webbotauth`: new revisions of cited drafts (gruszka -14, morrison -11, howe-vcon-lawful-basis -03, zhangb-dawn-entity-mdi -01, suresh-webbotauth-verification-outcome -03).
+
+Additions and corrections:
+
+- `ucp`: the milestone of the next version cut, titled 2026-12-08, renamed 2027-01-07 by 2026-12-01, and pull requests cited in the entry moved to 2027-03-30 on 2026-12-03; pull requests #866 (feed capability) and #985 merged; pull request #1183 (webmcp in the transport enum) among the open proposals; nomination windows of the proposed groups extended; an implementer's experimental flag on issue #1159. The same milestone correction in `browsers-webmcp` and `w3c-webmcp-cg-report`.
+- `w3c-agenticweb-wg`: the draft charter read at its state of 2026-12-04: a new mission, the out-of-scope list rewritten, two community groups added to the coordination list and the TAG entry removed; `w3c-agent-to-web-framework-cg` read against it.
+- `oidf-aauth`: the minutes of the first meeting (2026-11-30): initial chair and editor, the scope and six drafts adopted.
+- `kya-os`: in seams S1 (`/.well-known/mcp`) and S4 (signed response proofs and audit receipts); the ratification text and the edits since, and release 1.27.0.
+- `shopify` (AI Toolkit v2.6.0), `w3c-did-resolution` (Candidate Recommendation Draft of 2026-11-30), `x402` (pull request #1986 closed), `aaif-wg-agentic-commerce` (September report merged), `aaif-identity-trust` (two integrations moved to the Verified tier), `schemaorg-open-agent-commerce-items` (pull request #4957 merged, issue #4928 closed).
+- `w3c-ai-agent-protocol-cg`: the TPAC item removed from the next commitments (TPAC has passed).
+- Seams: in S3, APS section 4.4 on cumulative spend across a delegation subtree, and NTI-1 read again; in S1, an implementer's experimental flag for a media type of the UCP profile; KYA-OS in S1 and S4; the seams are still four.
+- Disclosure: contributions of the author of this map from 2026-11-30 to 2026-12-07, among them a technical note on Zenodo; the minutes of an AAIF workstream that list this map among its resources.
+- Calendar: the 60-day window moved to 2026-12-07.
+
+Deferred to 1.9:
+
+- Facts dated after 2026-12-04, among them KYA-OS pull request #361 (merged 2026-12-05), the evidence-link proposals of 2026-12-06 in UCP, ACP and A2A, Lighthouse pull request #17617 and WooCommerce pull request #71850.
+- The AAIF mailing lists of the Security and Privacy and the Identity and Trust working groups, not read for this version, apart from one message of the author in Disclosure.
+- Changes of sources reported by the weekly freshness check and not yet qualified.
+
+Not included, by decision: draft-craig-oauth-rar-payment-mandates, draft-nandakumar-agentproto-pace-authz, UCP Discussion #1130 and an a16z analysis of agent buying.
+
 **1.7 (2026-11-30).** One entry added (`kya-os`); corrections and additions to the living version. Facts dated after Friday 2026-11-27 are deferred to 1.8, except corrections of the state of a source already cited and contributions of the author of this map.
 
 IETF, read again on the datatracker on 2026-11-30:

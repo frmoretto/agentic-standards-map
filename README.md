@@ -8,7 +8,7 @@ Every statement is dated and points to a public source. The map makes no predict
 
 This map documents public standardisation activity, specifications and declared commitments. It does not measure market adoption, transaction volume, cross-protocol interoperability or the reliability of deployed implementations. Implementation claims are reported only where supported by dated public evidence and are not treated as evidence of interoperability.
 
-*Version 1.7 (2026-11-30) · site updated 2026-11-30. The map is updated as venues move; each entry carries its own read date.*
+*Version 1.8 (2026-12-07) · site updated 2026-12-07. The map is updated as venues move; each entry carries its own read date.*
 
 DOI (all versions): [10.5281/zenodo.23357361](https://doi.org/10.5281/zenodo.23357361)
 
@@ -26,10 +26,8 @@ DOI (all versions): [10.5281/zenodo.23357361](https://doi.org/10.5281/zenodo.233
 
 ## Next on the calendar
 
-- **30 Nov** OpenID Foundation AAuth Working Group: first meeting, 18:00 UTC
-- **1 Dec** W3C Agent Identity Registry CG: next call, announced by the chair on the list
-- **2 Dec** UCP Bulk Product Discovery DWG: final wrap-up meeting, according to the minutes of 2026-11-18
-- **3 Dec** IETF AUDIT: the audit list reopens to messages
+- **16 Dec** IETF AGENTPROTO: first virtual interim meeting
+- **1 to 4 Feb** IETF AIPREF: interim meeting in eight sessions, two a day, 00:15 to 03:30 and 03:30 to 07:30 UTC
 
 Full 60-day calendar: [Calendar](map-bundle.md#part-calendar)
 
@@ -67,7 +65,7 @@ Corrections and missing sources: [open an issue on the repository](https://githu
 
 ### How to cite
 
-Marinoni Moretto, F. (2026). Agentic Standards Map (Version 1.7) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24683250
+Marinoni Moretto, F. (2026). Agentic Standards Map (Version 1.8) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24683250
 
 Please cite the entry id, the date it was read and the DOI. To cite the map in general, use https://doi.org/10.5281/zenodo.23357361.
 
