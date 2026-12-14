@@ -1,0 +1,45 @@
+{
+ "id": "w3c-webai-ig",
+ "name": "W3C Web & AI Interest Group",
+ "org": "W3C",
+ "kind": "venue",
+ "tier": "context",
+ "status": "Interest Group chartered from 2025-11-27 to 2027-11-27; its charter says \"The Interest Group does not produce Recommendation-track documents.\" and that it may develop reports. One chair, Fabien Gandon (Inria), and one W3C staff contact; public mailing list public-webai (group page and charter, read 2026-12-14).",
+ "status_as_of": "2026-12-14",
+ "relevance": "The group page gives its mission as \"to provide a forum to explore and discuss how emerging Artificial Intelligence (AI) related technologies are impacting and intersecting with Web technologies\". At its call of 2026-12-08 the group heard a presentation of the Worldwide Agentic Web challenge of Cognizant and a presentation of this map (public minutes of 2026-12-08).",
+ "participation": "The author of this map is an Invited Expert in this group and presented this map at its call of 2026-12-08; see Disclosure.",
+ "sources": [
+  {
+   "url": "https://www.w3.org/groups/ig/webai/",
+   "read": "2026-12-14",
+   "class": "statement"
+  },
+  {
+   "url": "https://www.w3.org/2025/10/webai-ig-charter.html",
+   "read": "2026-12-14",
+   "class": "normative"
+  },
+  {
+   "url": "https://www.w3.org/2026/12/08-webai-minutes.html",
+   "read": "2026-12-14",
+   "class": "statement"
+  },
+  {
+   "url": "https://lists.w3.org/Archives/Public/public-webai/2026Dec/",
+   "read": "2026-12-14",
+   "class": "statement"
+  }
+ ],
+ "overlaps": [
+  "w3c-agenticweb-wg",
+  "w3c-gs1-ecommerce-workshop"
+ ],
+ "verified": "2026-12-14",
+ "evidence": {
+  "read": "On 2026-12-14: the group page (mission, chair, staff contact, mailing list), the charter linked from it as active (start and end dates, the Deliverables section), the public participants page (60 participants, 8 of them Invited Experts, from 28 organizations, on 2026-12-14), the minutes of the call of 2026-12-08 (attendees, the two presentations) and the December 2026 index of public-webai with the messages that announce the minutes and the report of the W3C/GS1 workshop.",
+  "not_read": "The group's GitHub repository w3c/webai and its project boards; the list archive before December 2026; the slides of the two presentations of 2026-12-08."
+ },
+ "url": "https://frmoretto.github.io/agentic-standards-map/entries/w3c-webai-ig.html",
+ "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/33a31caa44ef8ee7a89260763eab8cf2c37fb8a2/entries/w3c-webai-ig.yaml",
+ "licence": "https://creativecommons.org/licenses/by/4.0/"
+}

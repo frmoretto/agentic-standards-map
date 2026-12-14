@@ -21,7 +21,7 @@
   {
    "url": "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-07-15-dpp/",
    "archived": "https://web.archive.org/web/20261014063518/https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-07-15-dpp/",
-   "read": "2026-10-02",
+   "read": "2026-10-13",
    "class": "statement"
   },
   {
@@ -41,6 +41,6 @@
   "not_read": "The standard texts (paid): whether EN 18219 refers to ISO/IEC 15459 or 18975, and the status of EN 18239 and EN 18246."
  },
  "url": "https://frmoretto.github.io/agentic-standards-map/entries/cen-clc-jtc24-dpp.html",
- "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/79463869edb87b416157de6dac73837e885a1b43/entries/cen-clc-jtc24-dpp.yaml",
+ "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/33a31caa44ef8ee7a89260763eab8cf2c37fb8a2/entries/cen-clc-jtc24-dpp.yaml",
  "licence": "https://creativecommons.org/licenses/by/4.0/"
 }

@@ -4,14 +4,30 @@ PRODID:-//Agentic standards map//calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Agentic standards map: calendar
-X-WR-CALDESC:This calendar lists dated public events of the next 60 days de
- clared by the venues\; charter milestones beyond 60 days are listed in the
-  entries only\, and the individual draft expiries listed here are marked a
- s such: they are not commitments of a venue. Events as declared by the ven
- ues on 2026-12-07\; check the venue for later changes.
+X-WR-CALDESC:This calendar lists dated public events of the 60 days from 20
+ 26-12-14 declared by the venues\; charter milestones are listed in the ent
+ ries only\, and GitHub milestone due dates and release estimates of third 
+ parties are not listed. Individual draft expiries\, when listed\, are mark
+ ed as such: they are not commitments of a venue (none is listed in this ve
+ rsion). Events as declared by the venues on 2026-12-14\; check the venue f
+ or later changes.
 BEGIN:VEVENT
-UID:ietf-agentproto-2026-12-16-0.agentic-standards-map.invalid
-DTSTAMP:20261207T000000Z
+UID:w3c-agent-identity-registry-cg-2026-12-15-0.agentic-standards-map.inval
+ id
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:W3C Agent Identity Registry Protocol CG: call of the group\, 15:00 
+ UTC
+DESCRIPTION:W3C Agent Identity Registry Protocol CG: call of the group\, 15
+ :00 UTC Source: https://github.com/w3c-cg/agent-identity/blob/7ad98b0cddad
+ 97e63a2f1f3cbeaf4a451ba2e88f/meetings/2026/2026-12-15-agenda.md
+URL:https://frmoretto.github.io/agentic-standards-map/entries/w3c-agent-ide
+ ntity-registry-cg.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ietf-agentproto-2026-12-16-1.agentic-standards-map.invalid
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:IETF AGENTPROTO: first virtual interim meeting
@@ -22,8 +38,35 @@ URL:https://frmoretto.github.io/agentic-standards-map/entries/ietf-agentpro
  to.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ietf-aipref-2027-02-01-1.agentic-standards-map.invalid
-DTSTAMP:20261207T000000Z
+UID:w3c-digital-policy-wg-2027-01-13-2.agentic-standards-map.invalid
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:W3C: end of the Advisory Committee review of the proposed Digital P
+ olicy Platform Working Group charter
+DESCRIPTION:W3C: end of the Advisory Committee review of the proposed Digit
+ al Policy Platform Working Group charter\; public comments until 23:59 UTC
+  Source: https://lists.w3.org/Archives/Public/public-new-work/2026Dec/0001
+ .html
+URL:https://frmoretto.github.io/agentic-standards-map/entries/w3c-digital-p
+ olicy-wg.html
+END:VEVENT
+BEGIN:VEVENT
+UID:w3c-agenticweb-wg-2027-01-15-3.agentic-standards-map.invalid
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:W3C: end of the Advisory Committee review of the proposed Agentic W
+ eb Working Group charter
+DESCRIPTION:W3C: end of the Advisory Committee review of the proposed Agent
+ ic Web Working Group charter\; public comments until 23:59 UTC Source: htt
+ ps://lists.w3.org/Archives/Public/public-new-work/2026Dec/0004.html
+URL:https://frmoretto.github.io/agentic-standards-map/entries/w3c-agenticwe
+ b-wg.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ietf-aipref-2027-02-01-4.agentic-standards-map.invalid
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270205
 SUMMARY:IETF AIPREF: interim meeting in eight sessions\, two a day\, 00:15 

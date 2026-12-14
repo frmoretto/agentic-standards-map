@@ -76,7 +76,7 @@
  },
  "open_proposals": [
   {
-   "what": "Issue #4824: BookingChannel for LodgingBusiness, pointing to a well-known manifest.",
+   "what": "Issue #4824: BookingChannel for LodgingBusiness, pointing to a well-known manifest; open on 2026-10-13.",
    "author": "a participant",
    "date": "2026-05-23",
    "state": "open",
@@ -84,7 +84,7 @@
    "archived": "https://web.archive.org/web/20261015054636/https://github.com/schemaorg/schemaorg/issues/4824"
   },
   {
-   "what": "Issue #4786: WebPageSemanticRepresentation type for AI agent consumption.",
+   "what": "Issue #4786: WebPageSemanticRepresentation type for AI agent consumption; open on 2026-10-13.",
    "author": "a participant",
    "date": "2026-03-25",
    "state": "open",
@@ -92,7 +92,7 @@
    "archived": "https://web.archive.org/web/20261015055005/https://github.com/schemaorg/schemaorg/issues/4786"
   },
   {
-   "what": "Issue #4828: SoftwareAgent type (possible subtype of SoftwareApplication).",
+   "what": "Issue #4828: SoftwareAgent type (possible subtype of SoftwareApplication); open on 2026-10-13.",
    "author": "a participant",
    "date": "2026-05-25",
    "state": "open",
@@ -100,7 +100,7 @@
    "archived": "https://web.archive.org/web/20261015055051/https://github.com/schemaorg/schemaorg/issues/4828"
   },
   {
-   "what": "Issue #4774: PaymentMethod collections or profiles via @id for acceptedPaymentMethod on Offer.",
+   "what": "Issue #4774: PaymentMethod collections or profiles via @id for acceptedPaymentMethod on Offer; open on 2026-10-13.",
    "author": "a participant",
    "date": "2026-02-27",
    "state": "open",
@@ -116,7 +116,7 @@
    "archived": "https://web.archive.org/web/20261015055138/https://github.com/schemaorg/schemaorg/issues/4928"
   },
   {
-   "what": "Issues #4572 and #4615: cart object and structured payloads for cart and checkout actions.",
+   "what": "Issues #4572 and #4615: cart object and structured payloads for cart and checkout actions; open on 2026-10-13.",
    "author": "a participant",
    "date": "2025-11-10",
    "state": "open",
@@ -124,7 +124,7 @@
    "archived": "https://web.archive.org/web/20261012053119/https://github.com/schemaorg/schemaorg/issues/4572"
   },
   {
-   "what": "Issue #4525: economic operator attribute on Product.",
+   "what": "Issue #4525: economic operator attribute on Product; open on 2026-10-13.",
    "author": "a participant",
    "date": "2025-10-09",
    "state": "open",
@@ -140,6 +140,6 @@
   }
  ],
  "url": "https://frmoretto.github.io/agentic-standards-map/entries/schemaorg-open-agent-commerce-items.html",
- "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/79463869edb87b416157de6dac73837e885a1b43/entries/schemaorg-open-agent-commerce-items.yaml",
+ "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/33a31caa44ef8ee7a89260763eab8cf2c37fb8a2/entries/schemaorg-open-agent-commerce-items.yaml",
  "licence": "https://creativecommons.org/licenses/by/4.0/"
 }

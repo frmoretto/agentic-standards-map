@@ -49,7 +49,7 @@
   },
   {
    "url": "https://github.com/The-Building-Blocks/accord-x402-contract-server",
-   "read": "2026-10-15",
+   "read": "2026-11-16",
    "class": "third-party"
   },
   {
@@ -80,6 +80,6 @@
   }
  ],
  "url": "https://frmoretto.github.io/agentic-standards-map/entries/accord-project.html",
- "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/79463869edb87b416157de6dac73837e885a1b43/entries/accord-project.yaml",
+ "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/33a31caa44ef8ee7a89260763eab8cf2c37fb8a2/entries/accord-project.yaml",
  "licence": "https://creativecommons.org/licenses/by/4.0/"
 }

@@ -45,7 +45,7 @@
   {
    "url": "https://fidoalliance.org/fido-alliance-to-develop-standards-for-trusted-ai-agent-interactions/",
    "archived": "https://web.archive.org/web/20261014061119/https://fidoalliance.org/fido-alliance-to-develop-standards-for-trusted-ai-agent-interactions/",
-   "read": "2026-10-03",
+   "read": "2026-10-19",
    "class": "decision"
   },
   {
@@ -171,6 +171,6 @@
   }
  ],
  "url": "https://frmoretto.github.io/agentic-standards-map/entries/ap2.html",
- "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/79463869edb87b416157de6dac73837e885a1b43/entries/ap2.yaml",
+ "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/33a31caa44ef8ee7a89260763eab8cf2c37fb8a2/entries/ap2.yaml",
  "licence": "https://creativecommons.org/licenses/by/4.0/"
 }
