@@ -5,7 +5,7 @@ kind: work-item
 tier: context
 status: 'Two individual Internet-Drafts by Iman Schrock (EMILIA Protocol, Inc.) were current on 2026-10-08: draft-schrock-ep-architecture-03 (2026-09-06, Informational) and draft-schrock-action-evidence-boundary-07 (2026-09-25, Informational). The Apache-2.0 repository emiliaprotocol/emilia-protocol was created on 2026-03-13.'
 status_as_of: 2026-10-08
-relevance: 'The architecture draft "composes the Canonical Action Identifier (CAID), Authorization Evidence Chain (AEC), and Action Evidence Boundary (AEB)" and says "A valid signature, a current credential, a satisfied evidence requirement, and an observed effect remain different facts." The README says "EMILIA Gate checks authority before a protected tool runs"; its example MCP payment server "refuses a call without approval, binds approval to the amount, currency, vendor, and destination", and the README calls the example "a local demonstration" with "a mock payment tool". The boundary draft refers to AP2 repeatedly (counts in the evidence). On the AUDIT list its author and Sumit Ahuja are writing an expected-record draft that cites the boundary draft (see ietf-audit); on the agentproto list the author pointed on 2026-10-03 to the repository''s response-loss example. AAIF Identity and Trust issue #13 compares MintID and Proofable; EMILIA does not appear in the comments of that issue read on 2026-10-08.'
+relevance: 'The architecture draft "composes the Canonical Action Identifier (CAID), Authorization Evidence Chain (AEC), and Action Evidence Boundary (AEB)" and says "A valid signature, a current credential, a satisfied evidence requirement, and an observed effect remain different facts." The README says "EMILIA Gate checks authority before a protected tool runs"; its example MCP payment server "refuses a call without approval, binds approval to the amount, currency, vendor, and destination", and the README calls the example "a local demonstration" with "a mock payment tool". The boundary draft refers to AP2 repeatedly (counts in the evidence). On 2026-10-06 Sumit Ahuja wrote on the AUDIT list that he and the author were writing an expected-record draft that cites the boundary draft; no such draft is found on the datatracker on 2026-11-23 (see ietf-audit). On the agentproto list the author pointed on 2026-10-03 to the repository''s response-loss example. AAIF Identity and Trust issue #13 compares MintID and Proofable; EMILIA does not appear in the comments of that issue read on 2026-10-08.'
 sources:
 - url: https://datatracker.ietf.org/doc/draft-schrock-ep-architecture/
   read: 2026-10-08
@@ -22,14 +22,17 @@ sources:
 - url: https://github.com/aaif/wg-identity-and-trust/issues/13
   read: 2026-10-08
   class: third-party
+- url: https://mailarchive.ietf.org/arch/msg/audit/RveBSBTLmpMzpU0BGHRfyVnoIt8/
+  read: 2026-10-08
+  class: third-party
 overlaps:
 - ietf-audit
 - ietf-agentproto
 - ap2
 seams:
 - S4
-verified: 2026-10-08
+verified: 2026-11-23
 evidence:
-  read: 'The texts of the architecture draft -03 and the boundary draft -07, the README and the repository metadata, and the comments of AAIF issue #13, read 2026-10-08.'
+  read: 'On 2026-12-14: no source was read again; the sentence on the expected-record draft was put in the past and dated from the record of ietf-audit (the AUDIT list message of 2026-10-06, read 2026-10-08 and added to sources; the datatracker name search of 2026-11-23). The texts of the architecture draft -03 and the boundary draft -07, the README and the repository metadata, and the comments of AAIF issue #13, read 2026-10-08.'
   not_read: The CAID and EP-AEC drafts, the other drafts of the same author, the code of the repository beyond the README.
   not_found: 'Not found, 2026-10-08: EMILIA in the comments of AAIF issue #13 (7 comments).'

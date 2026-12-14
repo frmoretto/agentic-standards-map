@@ -1,0 +1,42 @@
+id: w3c-webagents-cg
+name: W3C Autonomous Agents on the Web Community Group
+org: W3C
+kind: venue
+tier: context
+status: 'Community Group created 2023-03-20 (W3C group data); its charter, posted 2023-11-20, says "No specifications will be produced under the current charter." and that the group may produce Community Group Reports; the group page lists four chairs, Andrei Ciortea, Rem Collier, Antoine Zimmermann and Ege Korkan (read 2026-12-14). In the repository w3c-cg/webagents, up to 2026-12-11: the agenda of its TPAC meeting of 2026-10-26 included a talk by the two co-chairs of the AI Agent Protocol CG; the latest meeting notes are those of 2026-11-06, which record the scoping of an Interaction Task Force; on 2026-11-27 the description of that task force and a draft report, "Requirements for Interaction Protocols" (CG-DRAFT, sections still in template text), were added, and no later commit is found (read 2026-12-14).'
+status_as_of: 2026-12-14
+relevance: 'The group page says the group "is interested in the design of Web-based Multi-Agent Systems (MAS) for the deployment of world-wide hybrid communities of people and artificial agents on the Web". The charter of the W3C Web & AI Interest Group names it among the groups to coordinate with, and pull request #965 of w3c/charter-drafts (merged 2026-11-30) added it to the coordination list of the draft Agentic Web Working Group charter.'
+participation: The author of this map took part in the meeting of 2026-11-06 and introduced this map in the round of introductions (meeting notes); see Disclosure.
+sources:
+- url: https://www.w3.org/community/webagents/
+  read: 2026-12-14
+  class: statement
+- url: https://www.w3.org/community/webagents/charter/
+  read: 2026-12-14
+  class: normative
+- url: https://api.w3.org/groups/cg/webagents
+  read: 2026-12-14
+  class: statement
+- url: https://github.com/w3c-cg/webagents/blob/a549f0f/Meetings/2026-10-26-TPAC/Readme.md
+  read: 2026-12-14
+  class: statement
+- url: https://github.com/w3c-cg/webagents/blob/a549f0f/Meetings/RegularMeetings/2026-11-06.md
+  read: 2026-12-14
+  class: statement
+- url: https://github.com/w3c-cg/webagents/blob/a549f0f/TaskForces/Interaction/Reports/interaction-requirements.html
+  read: 2026-12-14
+  class: statement
+- url: https://github.com/w3c/charter-drafts/pull/965
+  read: 2026-12-14
+  class: decision
+- url: https://www.w3.org/2025/10/webai-ig-charter.html
+  read: 2026-12-14
+  class: normative
+overlaps:
+- w3c-ai-agent-protocol-cg
+- w3c-agenticweb-wg
+- w3c-webai-ig
+verified: 2026-12-14
+evidence:
+  read: 'On 2026-12-14: the group page (description, chairs, tools; 183 participants printed on the page), the charter page (posted 2023-11-20: goals, scope of work, deliverables, liaisons) and the W3C group data on api.w3.org (creation date 2023-03-20, not closed). Through gh, read only: the repository metadata (created 2023-04-25, last push 2026-11-27), the README (three draft reports listed), the listing of the Meetings, RegularMeetings and TaskForces folders, the 40 most recent commits up to 2026-12-11 (from 2026-03-27 to 2026-11-27, none after 2026-11-27), and at commit a549f0f (2026-11-27) the TPAC 2026 agenda, the notes of 2026-11-06, the README of the Interaction Task Force and its draft report. Pull request #965 of w3c/charter-drafts (merged 2026-11-30, one file, 2026/agenticweb-wg.html, which gains the group in the coordination list) and the Coordination section of the Web & AI IG charter. Contributions of the account frmoretto in w3c-cg/webagents: 0 commits, 0 issues or pull requests involving it, 0 of 141 issue comments, 0 pull request review comments. The notes of the meeting of 2026-11-06 list the author of this map among those present and in the round of introductions.'
+  not_read: The public-webagents list archive; the group calendar on www.w3.org; the participants page; the slides of the TPAC meeting of 2026-10-26; the Interoperability and Manageable Affordances draft reports; meeting notes before 2026-11-06; the repository's issues and pull requests other than the contribution search; the 2023 draft charter in the charters folder; W3C minutes of the TPAC meeting.

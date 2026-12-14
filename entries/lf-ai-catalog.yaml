@@ -73,22 +73,22 @@ open_proposals:
   date: 2026-07-01
   state: closed
   url: https://github.com/Agent-Card/ai-catalog/issues/59
-- what: 'Issue #83: discovery-time access and monetization signalling (accessModel, x402).'
+- what: 'Issue #83: discovery-time access and monetization signalling (accessModel, x402); open on 2026-10-13.'
   author: a participant
   date: 2026-07-16
   state: open
   url: https://github.com/Agent-Card/ai-catalog/issues/83
-- what: 'Issue #86: federation governance metadata, machine-readable alternative to terms URLs.'
+- what: 'Issue #86: federation governance metadata, machine-readable alternative to terms URLs (open on 2026-10-13).'
   author: a participant
   date: 2026-07-17
   state: open
   url: https://github.com/Agent-Card/ai-catalog/issues/86
-- what: 'Issue #101: a catalog and registry observe and never grant authority.'
+- what: 'Issue #101: a catalog and registry observe and never grant authority (open on 2026-10-13).'
   author: a participant
   date: 2026-08-20
   state: open
   url: https://github.com/Agent-Card/ai-catalog/issues/101
-- what: 'Issue #114: measurement of did:web host identifiers.'
+- what: 'Issue #114: measurement of did:web host identifiers (open on 2026-10-13).'
   author: a participant
   date: 2026-09-13
   state: open

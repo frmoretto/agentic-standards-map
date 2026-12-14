@@ -52,7 +52,8 @@ Source classes, shown in the text: **normative** = normative text (specification
 **decision** = official decision or commitment (merged change, press release, ballot, announcement);
 **statement** = maintainer or chair statement; **third-party** = participant or third party.
 
-Dates: `status_as_of` is the date of the readings behind `status`; `verified` is the date of the most recent reading of any part of
+Dates: `status_as_of` is the date of the oldest reading still behind `status` (when one sentence of `status` is read again and
+the others are not, `status_as_of` stays at the date of the oldest of them); `verified` is the date of the most recent reading of any part of
 the entry, and is not earlier than `status_as_of` or than any `read` date of a source (`python tools/build_map.py --check` fails otherwise).
 `evidence.read` says which part was read on which date. `when` is one date, `approx.` plus one date, or `undated`: a week or a range
 (for example the IETF meeting week) is written in `what`. `open_proposals[].state` is one word of the enum; the reason or the date

@@ -8,7 +8,7 @@ status_as_of: 2026-10-14
 relevance: On receipts, -01 reads "Servers SHOULD include a Payment-Receipt header on successful responses"; the receipt table has four fields (status, method, timestamp, reference) and no signature field.
 sources:
 - url: https://datatracker.ietf.org/doc/draft-httpauth-payment/
-  read: 2026-10-03
+  read: 2026-10-13
   class: decision
 - url: https://www.ietf.org/archive/id/draft-httpauth-payment-01.txt
   read: 2026-10-03

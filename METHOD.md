@@ -55,6 +55,8 @@ Some of these reports are summarised by a language model. A summary only points 
 
 The checks only report. A change to an entry is read again at the source by the author before it enters the map, and the entry records the date of that reading. Material that is not public never enters the map.
 
+Before version 1.9 was published, its entries, seams, Disclosure and calendar were checked with the criteria of [Clarity Gate](https://clarity-gate.org/), a method of the author of this map: whether each statement of state has a source and a date of reading, whether what was not read at the source is marked as such, and whether the dates of an entry agree with each other. Statements found wanting were corrected where the text itself allowed it; those that need a new reading at the source are listed for version 1.10. The check reads the text; it does not make the entries Clarity Gated documents.
+
 ## Versions and citation
 
 The website is the living version and changes as venues move. Each DOI identifies a frozen snapshot: version 1.8 (2026-12-07) is the tag v1.8 of the repository and has the version DOI 10.5281/zenodo.24924084; version 1.7 (2026-11-30) is the tag v1.7 of the repository and has the version DOI 10.5281/zenodo.24683250; version 1.6 (2026-11-23) is the tag v1.6 of the repository and has the version DOI 10.5281/zenodo.24468366; version 1.5 (2026-11-16) is the tag v1.5 of the repository and has the version DOI 10.5281/zenodo.24281006; version 1.4 (2026-11-09) is the tag v1.4 of the repository and has the version DOI 10.5281/zenodo.24073152; version 1.3 (2026-11-02) is the tag v1.3 of the repository and has the version DOI 10.5281/zenodo.23882108; version 1.2 (2026-10-26) is the tag v1.2 of the repository and has the version DOI 10.5281/zenodo.23655852; version 1.1 (2026-10-19) is the tag v1.1 of the repository and has the version DOI 10.5281/zenodo.23464332; version 1.0.1 (2026-10-14) is the tag v1.0.1 and has the version DOI 10.5281/zenodo.23377309; version 1.0.0 is the tag v1.0.0 and has the version DOI 10.5281/zenodo.23357362. The concept DOI 10.5281/zenodo.23357361 always resolves to the latest version; cite the version DOI for the text you read.
@@ -64,6 +66,48 @@ Changes verified by Friday evening enter the following Monday's release; a Monda
 Archive copies: snapshots of the cited sources were requested on 2026-10-14 from the Wayback Machine of the Internet Archive, and the failed ones were requested again, in part, on 2026-10-15. Of 576 distinct URLs of the entries and notes, 357 now have a snapshot (291 saved on request, 66 that already had a copy from 2026-10-01 or later), 211 failed (206 of them with an error of the service) and 8 were not requested (a login, a token, a placeholder or a Google Doc). Where a snapshot exists, `map.json` and the JSON of the entry carry it in an `archived` field next to the URL, and the entry page links it. A snapshot is a copy kept by a third party, taken at the time shown in its address; it is not the text read on the date of reading.
 
 **Changelog.**
+
+**1.9 (2026-12-14).** Two entries added (`w3c-webai-ig`, `w3c-webagents-cg`); corrections and additions to the living version. Facts dated after Friday 2026-12-11 are deferred to 1.10, except corrections of the state of a source already cited.
+
+Checks of this version:
+
+- The entries, seams, Disclosure and calendar were checked with the criteria of Clarity Gate (see "How the entries are kept current"). Statements found wanting were corrected where the text itself allowed it: eight statements of state that had passed their date, and corrections in 28 entries (states dated, read dates aligned with the readings already recorded, internal contradictions resolved where the entry decides) and in the seams, the Disclosure and the calendar. Those that need a new reading at the source are listed for version 1.10.
+- Of the ten quotes that the quote check of version 1.8 did not find in the saved copy of their source, eight were corrected; fifteen quotes written before this version, two of them in records of earlier statuses that are kept verbatim, are still not found in the saved copies of their sources, and their review is deferred to 1.10.
+- The schema now says that `status_as_of` is the date of the oldest reading still behind `status`.
+
+W3C, read on 2026-12-14:
+
+- `w3c-agenticweb-wg`: the proposed charter went to Advisory Committee review on 2026-12-10, with public comments until 2027-01-15; the charter file changed again to 2026-12-09; the Agentic Web Community Group, named as the primary incubation venue, was launched on 2026-12-08. The same review in `w3c-agent-to-web-framework-cg`.
+- `w3c-digital-policy-wg`: the proposed charter of the Digital Policy Platform Working Group went to Advisory Committee review on 2026-12-07, with public comments until 2027-01-13; the proposed charter read for agents.
+- `w3c-agent-identity-registry-cg`: the minutes of the call of 2026-12-01 and the next call, on 2026-12-15.
+- `w3c-gs1-ecommerce-workshop`: the workshop report is final (announced on 2026-12-10).
+- `w3c-webai-ig` (new): the W3C Web & AI Interest Group. `w3c-webagents-cg` (new): the W3C Autonomous Agents on the Web Community Group.
+
+IETF, read on the datatracker and in the public date indexes of the lists on 2026-12-14:
+
+- `ietf-agentproto`: the use cases and requirements draft at -01 (2026-12-09); draft-konda-agentproto-evaluation-state at -03.
+- `ietf-dawn`: new revisions of the terminology and DAN drafts; draft-liu-dawn-verifiable-local-discovery-00 among the open proposals.
+- `ietf-wimse-aims`: replies to the call for adoption of the Workload Authorization Grant to 2026-12-11; no adoption state on the datatracker.
+- `ietf-audit`: a next commitment whose date had passed removed; the expected-record draft, announced before IETF 127, is still not found.
+
+Additions and corrections:
+
+- `ucp`: the Shopping Tech Council minutes of 2026-12-11 (soft freeze of the milestone 2027-01-07 on 2026-12-21); pull requests #987 and #1097 merged; issues #515 and #682 closed; the charters of the BNPL and Card Network Tokenization groups approved to proceed with nominations; pull request #1216 and issue #1203 among the open proposals. Issue #340 among the open proposals of `acp`.
+- `kya-os`: pull requests #357 and #361 merged (2026-12-05) and release 1.29.0; the request proof digest in seam S4.
+- `oidf-aauth`: the minutes of the meeting of 2026-12-07. `pact`: two changes to the specification text (2026-11-17 and 2026-11-25). `kyapay`: the TPAC breakout proposal had no slot.
+- `aaif-identity-trust`: the group's list read through its public archive; the operator confirmation for the second comparison round (2026-12-04).
+- Seams: in S4, KYA-OS pull request #361; in S1, the DID Resolution, Poppy and KYAPay lines dated against their entries; the seams are still four.
+- Disclosure: contributions of the author of this map from 2026-12-07 to 2026-12-11, among them an Internet-Draft; the presentation of this map to the W3C Web & AI Interest Group; the check with Clarity Gate, a method of the author; links to the AI KR CG Agentic AI Standards Landscape and its comparison note of 2026-12-09.
+- Calendar: the 60-day window moved to 2026-12-14; two Advisory Committee reviews and a community group call added.
+
+Deferred to 1.10:
+
+- Facts dated after 2026-12-11, among them AIPREF pull request #258 (merged 2026-12-14), UCP pull requests #1176 and #976 (merged 2026-12-13), new SCITT drafts and the outcome of the call for adoption of the Workload Authorization Grant.
+- The Clarity Gate points that need a new reading at the source; the fifteen quotes not found and the quotes whose attribution is to be reviewed.
+- The content of the proposed Agentic Web charter beyond its dates and chairs.
+- Changes of sources reported by the weekly freshness check and not yet qualified.
+
+Not included, by decision: draft-craig-oauth-rar-payment-mandates, draft-nandakumar-agentproto-pace-authz, UCP Discussion #1130, an a16z analysis of agent buying, UCP pull request #496 and issue #947, Lighthouse pull request #17617, and the moderation of the IETF AUDIT list.
 
 **1.8 (2026-12-07).** No entry added; corrections and additions to the living version. Facts dated after Friday 2026-12-04 are deferred to 1.9, except corrections of the state of a source already cited and contributions of the author of this map.
 

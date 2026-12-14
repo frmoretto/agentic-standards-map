@@ -32,7 +32,7 @@ sources:
   read: 2026-11-16
   class: third-party
 - url: https://github.com/The-Building-Blocks/accord-x402-contract-server
-  read: 2026-10-15
+  read: 2026-11-16
   class: third-party
 - url: https://github.com/frmoretto/agentic-standards-map/issues/1
   read: 2026-10-16

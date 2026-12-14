@@ -47,22 +47,22 @@ evidence:
   not_read: 'The well-known files named in #4824; whether the terms of PR #4871 are in release 30.1 (pending on 2026-10-03).'
   not_found: 'Not found in the repository read: a maintainer release date for the five issues.'
 open_proposals:
-- what: 'Issue #4824: BookingChannel for LodgingBusiness, pointing to a well-known manifest.'
+- what: 'Issue #4824: BookingChannel for LodgingBusiness, pointing to a well-known manifest; open on 2026-10-13.'
   author: a participant
   date: 2026-05-23
   state: open
   url: https://github.com/schemaorg/schemaorg/issues/4824
-- what: 'Issue #4786: WebPageSemanticRepresentation type for AI agent consumption.'
+- what: 'Issue #4786: WebPageSemanticRepresentation type for AI agent consumption; open on 2026-10-13.'
   author: a participant
   date: 2026-03-25
   state: open
   url: https://github.com/schemaorg/schemaorg/issues/4786
-- what: 'Issue #4828: SoftwareAgent type (possible subtype of SoftwareApplication).'
+- what: 'Issue #4828: SoftwareAgent type (possible subtype of SoftwareApplication); open on 2026-10-13.'
   author: a participant
   date: 2026-05-25
   state: open
   url: https://github.com/schemaorg/schemaorg/issues/4828
-- what: 'Issue #4774: PaymentMethod collections or profiles via @id for acceptedPaymentMethod on Offer.'
+- what: 'Issue #4774: PaymentMethod collections or profiles via @id for acceptedPaymentMethod on Offer; open on 2026-10-13.'
   author: a participant
   date: 2026-02-27
   state: open
@@ -72,12 +72,12 @@ open_proposals:
   date: 2026-09-26
   state: closed
   url: https://github.com/schemaorg/schemaorg/issues/4928
-- what: 'Issues #4572 and #4615: cart object and structured payloads for cart and checkout actions.'
+- what: 'Issues #4572 and #4615: cart object and structured payloads for cart and checkout actions; open on 2026-10-13.'
   author: a participant
   date: 2025-11-10
   state: open
   url: https://github.com/schemaorg/schemaorg/issues/4572
-- what: 'Issue #4525: economic operator attribute on Product.'
+- what: 'Issue #4525: economic operator attribute on Product; open on 2026-10-13.'
   author: a participant
   date: 2025-10-09
   state: open
