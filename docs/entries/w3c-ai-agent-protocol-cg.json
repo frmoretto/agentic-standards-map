@@ -109,6 +109,6 @@
   "not_found": "The group's white paper (\"Agent Network Protocol White Paper\", CG-DRAFT, index.html last changed on 2026-01-14) compares MCP, A2A, ANP, Agent Connect Protocol and Agent Communication Protocol; UCP, AP2, x402 and commerce are not found in it (read 2026-11-02)."
  },
  "url": "https://frmoretto.github.io/agentic-standards-map/entries/w3c-ai-agent-protocol-cg.html",
- "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/33a31caa44ef8ee7a89260763eab8cf2c37fb8a2/entries/w3c-ai-agent-protocol-cg.yaml",
+ "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/06bfae19124d9cc6354c6aeac2233d65338147b5/entries/w3c-ai-agent-protocol-cg.yaml",
  "licence": "https://creativecommons.org/licenses/by/4.0/"
 }

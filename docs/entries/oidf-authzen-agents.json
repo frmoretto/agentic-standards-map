@@ -4,14 +4,19 @@
  "org": "Independent",
  "kind": "work-item",
  "tier": "context",
- "status": "AARP and COAZ adopted as Working Group Drafts on 2026-06-15; to be refined through community review and interoperability testing.",
+ "status": "AARP and COAZ adopted as Working Group Drafts on 2026-06-15; to be refined through community review and interoperability testing. On 2026-12-17 the Working Group adopted COAZ-RAR, the COAZ binding for OAuth 2.0 Rich Authorization Requests, as a Working Group draft; the text entered the openid/authzen repository as profiles/authzen-coaz-rar-binding-1_0.md with pull request #826, merged on 2026-12-18. It refers normatively to the OAuth Working Group draft draft-ietf-oauth-rar-metadata-remediation.",
  "status_as_of": "2026-10-13",
- "relevance": "AARP covers prerequisites such as approvals, consent or attestations before a policy decision; COAZ, the profile for MCP tool authorization, maps information models into the Subject-Action-Resource-Context structure. The OpenID Foundation published a whitepaper, \"Identity Management for Agentic AI\" (OpenID Foundation page 2025-10-07, arXiv 2510.25819 v1 2025-10-29), on authentication and authorization for AI agents; it \"outlines the resources already available for securing today's agents and presents a strategic agenda\". The whitepaper names Web Bot Auth, one IETF proposal described as a \"passport for agents\", and the Agent Payments Protocol (AP2); it does not name UCP, ACP, x402 or TAP (text search, counts in the evidence).",
+ "relevance": "AARP covers prerequisites such as approvals, consent or attestations before a policy decision; COAZ, the profile for MCP tool authorization, maps information models into the Subject-Action-Resource-Context structure. The OpenID Foundation published a whitepaper, \"Identity Management for Agentic AI\" (OpenID Foundation page 2025-10-07, arXiv 2510.25819 v1 2025-10-29), on authentication and authorization for AI agents; it \"outlines the resources already available for securing today's agents and presents a strategic agenda\". The whitepaper names Web Bot Auth, an IETF proposal that it describes as a \"passport for agents\", and the Agent Payments Protocol (AP2); it does not name UCP, ACP, x402 or TAP (text search, counts in the evidence).",
  "sources": [
   {
    "url": "https://arxiv.org/abs/2510.25819",
    "archived": "https://web.archive.org/web/20261008130758/https://arxiv.org/abs/2510.25819",
    "read": "2026-10-06",
+   "class": "third-party"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2510.25819v1",
+   "read": "2026-12-21",
    "class": "third-party"
   },
   {
@@ -31,6 +36,21 @@
    "archived": "https://web.archive.org/web/20261012025353/https://openid.net/wg/",
    "read": "2026-10-02",
    "class": "statement"
+  },
+  {
+   "url": "https://github.com/openid/authzen/pull/826",
+   "read": "2026-12-21",
+   "class": "decision"
+  },
+  {
+   "url": "https://github.com/openid/authzen/blob/a73f46c/profiles/authzen-coaz-rar-binding-1_0.md",
+   "read": "2026-12-21",
+   "class": "normative"
+  },
+  {
+   "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-rar-metadata-remediation/",
+   "read": "2026-12-21",
+   "class": "third-party"
   }
  ],
  "overlaps": [
@@ -39,13 +59,13 @@
  "seams": [
   "S3"
  ],
- "verified": "2026-10-13",
+ "verified": "2026-12-21",
  "evidence": {
-  "read": "The announcement of the drafts (read 2026-10-02 and again 2026-10-13, \"Published June 15, 2026\") and the working groups page (2026-10-02); the arXiv version and the OpenID whitepaper page, 2026-10-06.",
+  "read": "On 2026-12-21: pull request #826 of openid/authzen (merged 2026-12-18, which states that the Working Group adopted COAZ-RAR on 2026-12-17), the profile file at a73f46c (its normative references), the messages of the openid-specs-authzen list of 2026-12-03 to 2026-12-16 on the proposal and the vote (public archive), the datatracker record of draft-ietf-oauth-rar-metadata-remediation; and the text of the arXiv version (PDF, v1), for the description of Web Bot Auth. Only the sentence on COAZ-RAR was added to the status; the rest rests on the reading of 2026-10-13, so status_as_of is unchanged. The announcement of the drafts (read 2026-10-02 and again 2026-10-13, \"Published June 15, 2026\") and the working groups page (2026-10-02); the arXiv version and the OpenID whitepaper page, 2026-10-06.",
   "not_read": "Authorization API 1.0 Final approval seen only in a search result.",
   "not_found": "Not found in the announcement, 2026-10-02: commerce, merchant, product. Counts in the text of the arXiv version, 2026-10-06: Web Bot Auth 8 times (one a reference, one an IETF proposal described as a \"passport for agents\"), Agent Payments Protocol (AP2) 3, commerce 2 and AuthZEN 1; not found, 2026-10-06: UCP, ACP, x402, TAP."
  },
  "url": "https://frmoretto.github.io/agentic-standards-map/entries/oidf-authzen-agents.html",
- "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/33a31caa44ef8ee7a89260763eab8cf2c37fb8a2/entries/oidf-authzen-agents.yaml",
+ "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/06bfae19124d9cc6354c6aeac2233d65338147b5/entries/oidf-authzen-agents.yaml",
  "licence": "https://creativecommons.org/licenses/by/4.0/"
 }

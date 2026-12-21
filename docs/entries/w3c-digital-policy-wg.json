@@ -54,6 +54,6 @@
   "not_found": "Not found in the proposed charter, 2026-12-14: agent (which also covers agents and AI agent), autonomous, delegat, commerce, merchant, product; AI occurs as a governed domain (mission, profile mechanism) and in the names of two ODRL profiles, never as an actor. On 2026-11-09: the commit history of w3c-wg-draft-charter-2026/ in w3c/odrl (the draft of this entry last changed on 2026-10-05; the second draft added on 2026-11-03, retitled on 2026-11-04, last changed on 2026-11-06), the second draft at commit 2bad2c5 (not found: agent, commerce, merchant, product), and the minutes of the TPAC session of 2026-10-28. Not found in the charter text, 2026-10-02: agent, commerce, merchant, product."
  },
  "url": "https://frmoretto.github.io/agentic-standards-map/entries/w3c-digital-policy-wg.html",
- "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/33a31caa44ef8ee7a89260763eab8cf2c37fb8a2/entries/w3c-digital-policy-wg.yaml",
+ "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/06bfae19124d9cc6354c6aeac2233d65338147b5/entries/w3c-digital-policy-wg.yaml",
  "licence": "https://creativecommons.org/licenses/by/4.0/"
 }
