@@ -44,6 +44,9 @@ SITE_TITLE = "Agentic standards map"
 SITE_NAME = "Agentic Standards Map"   # the name in the header of every page and in the breadcrumb of the entries
 TAGLINE = "Who is standardising agentic commerce, where, and what they have committed to next."   # under the name in the header of every page; also the second line of public/README.md
 INTRO_STRIP = "Maintained by %s. <strong>New here?</strong> Start with the %s."   # the tagline in the header already says what the map is
+# Visit statistics: the Cloudflare Web Analytics beacon of the site frmoretto.github.io, put before </body> of every
+# generated HTML page and nowhere else (not in map.json, the entry JSON, the bundle or the .docx). The token is public by nature.
+VISIT_STATS_BEACON = """<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ea8ed50d0b37496b86c62fb40fc1c728"}'></script><!-- End Cloudflare Web Analytics -->"""
 AUTHOR = "Francesco Marinoni Moretto"
 ORCID_ID = "0009-0004-0096-4712"
 ORCID = "https://orcid.org/" + ORCID_ID
@@ -68,7 +71,7 @@ CLASSES = {"normative": "normative text", "decision": "official decision or comm
 MATRIX_COLS = [("governance", "Owner / governance"), ("version_state", "Version and state"), ("signs", "What it signs"),
                ("signer", "Who signs"), ("record", "Receipt or record"), ("dispute", "Dispute"), ("source", "Source")]
 # the latest version that has a tag: updated by hand when a release is made (with RELEASED_TAG of tools/export_public.py)
-LATEST_RELEASE = ("1.9", "v1.9")   # fallback only: the version line of the README wins
+LATEST_RELEASE = ("1.10", "v1.10")   # fallback only: the version line of the README wins
 MATRIX_ORDER = ["ap2", "ucp", "acp", "x402", "visa-tap", "verifiable-intent", "emvco-agentic-payments-framework"]
 NOTE_PAGES = [  # (source file in the export, page, title, description)
     ("notes/intro.md", "intro.html", "Introduction", "Why the map exists, who it is for and how to read it."),
@@ -713,8 +716,8 @@ class Site:
                 '<title>%s</title>\n<meta name="description" content="%s">\n<link rel="canonical" href="%s">\n<link rel="stylesheet" href="%sstyle.css">\n%s%s</head>\n'
                 '<body>\n<header class="site">%s<p class="cadence">Updated weekly, new versions on Mondays &middot; Corrections: <a href="%s" rel="noopener">open an issue</a>'
                 ' &middot; Source and data: <a href="%s" rel="noopener">GitHub</a></p></header>\n%s<main>\n%s\n</main>\n'
-                '<footer class="site"><p class="cadence">Updated weekly: numbered versions are released on Mondays. To correct or propose an entry, <a href="%s" rel="noopener">open an issue</a>.</p>%s%s. Generated on %s from %s; content under CC BY 4.0. Generated from the data of the map, never edited by hand. No tracking, no scripts.</footer>\n</body>\n</html>\n'
-                % (esc(title), attr(desc), attr(self.base(path)), rel, alt, ld, nav, attr(NEW_ISSUE_URL), attr(self.a.repo_url), strip, body, attr(NEW_ISSUE_URL), esc(SITE_TITLE), (", version %s" % esc(self.version)) if self.version else "", self.today, commit))
+                '<footer class="site"><p class="cadence">Updated weekly: numbered versions are released on Mondays. To correct or propose an entry, <a href="%s" rel="noopener">open an issue</a>. <a href="%sdisclosure.html#about-and-contact">About and contact</a>.</p>%s%s. Generated on %s from %s; content under CC BY 4.0. Generated from the data of the map, never edited by hand. No cookies. Visits are counted in aggregate with Cloudflare Web Analytics.</footer>\n%s\n</body>\n</html>\n'
+                % (esc(title), attr(desc), attr(self.base(path)), rel, alt, ld, nav, attr(NEW_ISSUE_URL), attr(self.a.repo_url), strip, body, attr(NEW_ISSUE_URL), rel, esc(SITE_TITLE), (", version %s" % esc(self.version)) if self.version else "", self.today, commit, VISIT_STATS_BEACON))
         page = self.external_in_new_window(self.table_cells(page))
         target = self.out / path
         target.parent.mkdir(parents=True, exist_ok=True)

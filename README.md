@@ -8,7 +8,7 @@ Every statement is dated and points to a public source. The map makes no predict
 
 This map documents public standardisation activity, specifications and declared commitments. It does not measure market adoption, transaction volume, cross-protocol interoperability or the reliability of deployed implementations. Implementation claims are reported only where supported by dated public evidence and are not treated as evidence of interoperability.
 
-*Version 1.9 (2026-12-14) · site updated 2026-12-14. The map is updated as venues move; each entry carries its own read date.*
+*Version 1.10 (2026-12-21) · site updated 2026-12-21. The map is updated as venues move; each entry carries its own read date.*
 
 DOI (all versions): [10.5281/zenodo.23357361](https://doi.org/10.5281/zenodo.23357361)
 
@@ -26,11 +26,11 @@ DOI (all versions): [10.5281/zenodo.23357361](https://doi.org/10.5281/zenodo.233
 
 ## Next on the calendar
 
-- **15 Dec** W3C Agent Identity Registry Protocol CG: call of the group, 15:00 UTC
-- **16 Dec** IETF AGENTPROTO: first virtual interim meeting
 - **13 Jan** W3C: end of the Advisory Committee review of the proposed Digital Policy Platform Working Group charter
 - **15 Jan** W3C: end of the Advisory Committee review of the proposed Agentic Web Working Group charter
+- **26 Jan** IETF DAWN: virtual interim meeting
 - **1 to 4 Feb** IETF AIPREF: interim meeting in eight sessions, two a day, 00:15 to 03:30 and 03:30 to 07:30 UTC
+- **17 Feb** IETF DAWN: virtual interim meeting
 
 Full 60-day calendar: [Calendar](map-bundle.md#part-calendar)
 
@@ -68,7 +68,7 @@ Corrections and missing sources: [open an issue on the repository](https://githu
 
 ### How to cite
 
-Marinoni Moretto, F. (2026). Agentic Standards Map (Version 1.9) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24924084
+Marinoni Moretto, F. (2026). Agentic Standards Map (Version 1.10) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25218669
 
 Please cite the entry id, the date it was read and the DOI. To cite the map in general, use https://doi.org/10.5281/zenodo.23357361.
 

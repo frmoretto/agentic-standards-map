@@ -1,3 +1,9 @@
+## About and contact
+
+This map is written and kept by Francesco Marinoni Moretto. Write to him to correct an entry, to point to a source the map has missed, or about the method. The quickest way is an issue on the map's repository, https://github.com/frmoretto/agentic-standards-map/issues/new; other ways to reach him are on https://affero.it/contact, and how messages are handled is at https://affero.it/privacy. LinkedIn: https://www.linkedin.com/in/francesco-moretto.
+
+## Interests and participation
+
 The author of this map, Francesco Marinoni Moretto, has the following public interests and has taken part in several of the venues mapped. The full table of contributions is in the appendix "Full disclosure".
 
 **Interests**
@@ -6,6 +12,7 @@ The author of this map, Francesco Marinoni Moretto, has the following public int
 - Working paper: "Layered Agentic Retrieval" (LAR), SSRN, https://doi.org/10.2139/ssrn.6801118. It is a publisher-side proposal related to seam S1 (discovery layers) and to position statement #14 at the W3C/GS1 workshop.
 - Census of agentic surfaces: "Agentic surface census, 19 September 2026", Zenodo, https://doi.org/10.5281/zenodo.22893539; tool: https://github.com/frmoretto/ucp-probe
 - Atlas for Agents, a measurement of Italian accommodation (Puglia): https://atlasforagents.com/
+- Verification Lease: a technical note on Zenodo (all versions: https://doi.org/10.5281/zenodo.24861450) and the individual Internet-Draft draft-marinonimoretto-verification-lease (https://datatracker.ietf.org/doc/draft-marinonimoretto-verification-lease/; revision -01, read on 2026-12-21).
 - Public repository frmoretto/shopify-dev-mcp-changelog (release notes for @shopify/dev-mcp, see entry `shopify`): https://github.com/frmoretto/shopify-dev-mcp-changelog
 - Independent advisory activity.
 - Speaker at AGNTCon 2026 (San Jose), 2026-10-23, with the talk "Reading is Free, Spending is Not: What a Minimal Agent Learns Probing Live Ecommerce Endpoints" (program page read on 2026-10-13): https://events.linuxfoundation.org/agntcon-mcpcon-north-america/program/schedule/

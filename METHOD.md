@@ -38,6 +38,10 @@ Every source is tagged with one of four classes, shown in the text: **normative 
 
 A negative is always written as "not found in [corpus, date]": it describes the texts that were searched, not the world. What was read and what was not is in the appendix "Evidence and coverage".
 
+## What an automated observation reports
+
+When this map, or a tool it cites, states what a site serves on an agentic surface, the observation names who asked (the client: its user agent and, where used, its Web Bot Auth signature), when, the class of the outcome and the evidence. The classes are: not asked, by choice (robots.txt excludes the path for that client); blocked (a 403 from a web application firewall or bot protection, or a 200 that serves a verification page); limited (a 429, with or without Retry-After, to be tried again later); absent (a 404, or a soft 404); present but of the wrong type (for example HTML where JSON is expected, the case Lighthouse pull request #17576 reports for llms.txt); server or network error (a 5xx, or a timeout). An absence is stated only as "not found by this client on this date", as negatives are above. Lighthouse pull request #17705, merged on 2026-12-18, goes in the same direction: for a 403 with known firewall or bot-protection headers, and for any 429, it shows a dedicated message; it keeps the error code ERRORED_DOCUMENT_REQUEST, so these cases cannot be counted apart from other errors, and a verification page served with a 200 is not covered.
+
 ## Internet-Drafts at the IETF
 
 An Internet-Draft is not an IETF decision, and the map says which kind of draft it names. A **working group document** is a draft a working group has adopted; its name begins `draft-ietf-` followed by the group. An **individual Internet-Draft** has no working group: the datatracker lists it under "Individual Submissions" and shows no stream. Wherever the map names an individual draft it calls it individual, and an entry that exists only to list such drafts says so in its status. The datatracker states the standing of an individual draft in these words, copied on 2026-10-16 from the page https://datatracker.ietf.org/doc/draft-ranjbar-dane-did/: "This document is an Internet-Draft (I-D). Anyone may submit an I-D to the IETF. This I-D is not endorsed by the IETF and has no formal standing in the IETF standards process." The sentence holds for every individual draft in the map, including those named inside an entry whose organisation is IETF: that field names the venue of the work item (a charter, a list, a BoF), not an endorsement of the drafts the entry mentions. The group and the date of each draft named in the map were read on the datatracker (2026-10-13 to 2026-10-16).
@@ -57,15 +61,49 @@ The checks only report. A change to an entry is read again at the source by the 
 
 Before version 1.9 was published, its entries, seams, Disclosure and calendar were checked with the criteria of [Clarity Gate](https://clarity-gate.org/), a method of the author of this map: whether each statement of state has a source and a date of reading, whether what was not read at the source is marked as such, and whether the dates of an entry agree with each other. Statements found wanting were corrected where the text itself allowed it; those that need a new reading at the source are listed for version 1.10. The check reads the text; it does not make the entries Clarity Gated documents.
 
+## Visit statistics
+
+Visits to these pages are counted with Cloudflare Web Analytics. It sets no cookies and shows the author only aggregate figures (page views, visits, top pages, referring sites, country, browser and device type); the author does not see visitors' IP addresses.
+
 ## Versions and citation
 
-The website is the living version and changes as venues move. Each DOI identifies a frozen snapshot: version 1.8 (2026-12-07) is the tag v1.8 of the repository and has the version DOI 10.5281/zenodo.24924084; version 1.7 (2026-11-30) is the tag v1.7 of the repository and has the version DOI 10.5281/zenodo.24683250; version 1.6 (2026-11-23) is the tag v1.6 of the repository and has the version DOI 10.5281/zenodo.24468366; version 1.5 (2026-11-16) is the tag v1.5 of the repository and has the version DOI 10.5281/zenodo.24281006; version 1.4 (2026-11-09) is the tag v1.4 of the repository and has the version DOI 10.5281/zenodo.24073152; version 1.3 (2026-11-02) is the tag v1.3 of the repository and has the version DOI 10.5281/zenodo.23882108; version 1.2 (2026-10-26) is the tag v1.2 of the repository and has the version DOI 10.5281/zenodo.23655852; version 1.1 (2026-10-19) is the tag v1.1 of the repository and has the version DOI 10.5281/zenodo.23464332; version 1.0.1 (2026-10-14) is the tag v1.0.1 and has the version DOI 10.5281/zenodo.23377309; version 1.0.0 is the tag v1.0.0 and has the version DOI 10.5281/zenodo.23357362. The concept DOI 10.5281/zenodo.23357361 always resolves to the latest version; cite the version DOI for the text you read.
+The website is the living version and changes as venues move. Each DOI identifies a frozen snapshot: version 1.9 (2026-12-14) is the tag v1.9 of the repository and has the version DOI 10.5281/zenodo.25218669; version 1.8 (2026-12-07) is the tag v1.8 of the repository and has the version DOI 10.5281/zenodo.24924084; version 1.7 (2026-11-30) is the tag v1.7 of the repository and has the version DOI 10.5281/zenodo.24683250; version 1.6 (2026-11-23) is the tag v1.6 of the repository and has the version DOI 10.5281/zenodo.24468366; version 1.5 (2026-11-16) is the tag v1.5 of the repository and has the version DOI 10.5281/zenodo.24281006; version 1.4 (2026-11-09) is the tag v1.4 of the repository and has the version DOI 10.5281/zenodo.24073152; version 1.3 (2026-11-02) is the tag v1.3 of the repository and has the version DOI 10.5281/zenodo.23882108; version 1.2 (2026-10-26) is the tag v1.2 of the repository and has the version DOI 10.5281/zenodo.23655852; version 1.1 (2026-10-19) is the tag v1.1 of the repository and has the version DOI 10.5281/zenodo.23464332; version 1.0.1 (2026-10-14) is the tag v1.0.1 and has the version DOI 10.5281/zenodo.23377309; version 1.0.0 is the tag v1.0.0 and has the version DOI 10.5281/zenodo.23357362. The concept DOI 10.5281/zenodo.23357361 always resolves to the latest version; cite the version DOI for the text you read.
 
 Changes verified by Friday evening enter the following Monday's release; a Monday with no change to citable content produces no new version. Corrections and proposals go through issues on the repository, one per entry, so that each change has a public trail.
 
 Archive copies: snapshots of the cited sources were requested on 2026-10-14 from the Wayback Machine of the Internet Archive, and the failed ones were requested again, in part, on 2026-10-15. Of 576 distinct URLs of the entries and notes, 357 now have a snapshot (291 saved on request, 66 that already had a copy from 2026-10-01 or later), 211 failed (206 of them with an error of the service) and 8 were not requested (a login, a token, a placeholder or a Google Doc). Where a snapshot exists, `map.json` and the JSON of the entry carry it in an `archived` field next to the URL, and the entry page links it. A snapshot is a copy kept by a third party, taken at the time shown in its address; it is not the text read on the date of reading.
 
 **Changelog.**
+
+**1.10 (2026-12-21).** No entry added; corrections and additions to the living version. Facts dated after Friday 2026-12-18 are deferred to 1.11, except corrections of the state of a source already cited and a correction of the short Disclosure.
+
+Method and site:
+
+- Method: a section on what an automated observation of an agentic surface reports (who asked, when, the class of the outcome and the evidence), with Lighthouse pull request #17705 as a step in the same direction.
+- Site: visits to the pages are counted with Cloudflare Web Analytics, which sets no cookies; the footer says so instead of "No tracking, no scripts", and the Method has a section on visit statistics.
+- Disclosure: a section "About and contact" at its head, linked from the footer of every page.
+- Versions: the version DOI of 1.9 (10.5281/zenodo.25218669) added to the list of versions.
+
+Corrections of state and additions:
+
+- `ard`: specification v1.0, "Status: Release", dated 2026-12-17: a domain publishes its entries at /.well-known/ai-catalog.json, at /.well-known/ard.json or at both, and a first-time publisher should serve ai-catalog.json; the ARD entry is a subclass of the AI Catalog entry.
+- `ucp`: Lodging Booking out of draft status (pull request #1257, merged 2026-12-17); pull requests #1176 and #976 (2026-12-13) and #1183 (2026-12-17) merged; pull request #1092 closed without merge.
+- `ietf-dnsaid`: draft-ranjbar-dane-did described from its text: a DANE-EE key binding for DID verification keys under a DNSSEC-signed `_did` name, with no DID method of its own and no discovery.
+- `oidf-authzen-agents`: COAZ-RAR adopted as a Working Group draft on 2026-12-17; the whitepaper's description of Web Bot Auth read in its full text.
+- `ietf-aipref`: the vocabulary draft at -09 and pull request #258 merged (2026-12-14); draft-ovalles-ai-terms-03 read and summarised (issue #35).
+- `ietf-webbotauth`: the scope of the charter as a co-chair stated it on the list on 2026-12-18 (anonymous authentication of bots in scope; identifying users behind bots out of it).
+- `ietf-wimse-aims`: the call for adoption of the Workload Authorization Grant, opened on 2026-11-30, closes on 2026-12-21; its outcome was not announced by this version.
+- `aaif-wg-agentic-commerce`: draft-krausz-verification-state at -04. `ietf-audit`: draft-sharif-agent-audit-trail at -12; the datatracker state of draft-izmaylov-agent-permission-receipts.
+- Disclosure: the Verification Lease among the author's interests; a preprint of the author on SSRN (2026-10-19); contributions of the author from 2026-12-12 to 2026-12-18, among them revision -01 of the Internet-Draft; the participation field of `ucp` extended to 2026-12-18.
+- Calendar: the 60-day window moved to 2026-12-21; two past rows removed; two DAWN interim meetings added.
+
+Deferred to 1.11:
+
+- Facts dated after 2026-12-18, among them the outcome of the call for adoption of the Workload Authorization Grant, a new revision of draft-cui-dawn-mdi-model and draft-krishnamoorthy-killhook.
+- Drafts proposed for the map that need a reading: draft-schrock-agent-operation-continuity, draft-romo-scitt-agentic-commerce-receipts, draft-ashcroft-approval-record, draft-schrock-oauth-exact-action-identifiers, and a separate entry for draft-luzhnov-ocx.
+- The review of quotes not found, of quote attributions and of the Clarity Gate points that need a new reading, in the entries that 1.10 does not touch; the content of the proposed Agentic Web charter; the source changes reported by the weekly freshness check.
+
+Not included, by decision: Elementor pull request #38834 (open), and an adoption of A2A reported without a primary source.
 
 **1.9 (2026-12-14).** Two entries added (`w3c-webai-ig`, `w3c-webagents-cg`); corrections and additions to the living version. Facts dated after Friday 2026-12-11 are deferred to 1.10, except corrections of the state of a source already cited.
 
