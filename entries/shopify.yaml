@@ -62,6 +62,7 @@ sources:
 overlaps:
 - ucp
 - browsers-webmcp
+- mcp-skills
 seams:
 - S1
 - S4

@@ -8,7 +8,7 @@ The author used large language model assistants for source retrieval, for checki
 
 An item is included if its public texts define or discuss how an agent finds, identifies, pays or transacts with a seller, a product or a service. Items that touch the subject without being on that path are listed as context entries.
 
-Entries are grouped by the kind of body behind them: W3C, IETF, GS1, UN/CEFACT, other standards bodies (CEN/CENELEC and IEEE), AAIF, the Linux Foundation (with the projects of its Joint Development Foundation, such as DIF), independent projects (for example schema.org, ARD, the OpenID Foundation and the positions of browser vendors) and industry. Industry groups the protocols and programmes published by companies or industry consortia; EMVCo and the FIDO Alliance are consortia.
+Entries are grouped by the kind of body behind them: W3C, IETF, GS1, UN/CEFACT, other standards bodies (CEN/CENELEC, IEEE and ISO), AAIF, the Linux Foundation (with the projects of its Joint Development Foundation, such as DIF), independent projects (for example schema.org, ARD, the OpenID Foundation and the positions of browser vendors) and industry. Industry groups the protocols and programmes published by companies or industry consortia; EMVCo and the FIDO Alliance are consortia.
 
 Not covered: 3GPP (its agent discovery work is surveyed in draft-jimenez-dawn-discovery-landscape-00), ETSI, ITU-T and ISO/IEC JTC 1/SC 42.
 
@@ -44,7 +44,7 @@ When this map, or a tool it cites, states what a site serves on an agentic surfa
 
 ## Internet-Drafts at the IETF
 
-An Internet-Draft is not an IETF decision, and the map says which kind of draft it names. A **working group document** is a draft a working group has adopted; its name begins `draft-ietf-` followed by the group. An **individual Internet-Draft** has no working group: the datatracker lists it under "Individual Submissions" and shows no stream. Wherever the map names an individual draft it calls it individual, and an entry that exists only to list such drafts says so in its status. The datatracker states the standing of an individual draft in these words, copied on 2026-10-16 from the page https://datatracker.ietf.org/doc/draft-ranjbar-dane-did/: "This document is an Internet-Draft (I-D). Anyone may submit an I-D to the IETF. This I-D is not endorsed by the IETF and has no formal standing in the IETF standards process." The sentence holds for every individual draft in the map, including those named inside an entry whose organisation is IETF: that field names the venue of the work item (a charter, a list, a BoF), not an endorsement of the drafts the entry mentions. The group and the date of each draft named in the map were read on the datatracker (2026-10-13 to 2026-10-16).
+An Internet-Draft is not an IETF decision, and the map says which kind of draft it names. A **working group document** is a draft a working group has adopted; its name begins `draft-ietf-` followed by the group. An **individual Internet-Draft** has no working group: the datatracker lists it under "Individual Submissions" and shows no stream. Wherever the map names an individual draft it calls it individual, and an entry that exists only to list such drafts says so in its status. The datatracker states the standing of an individual draft in these words, copied on 2026-10-16 from the page https://datatracker.ietf.org/doc/draft-ranjbar-dane-did/: "This document is an Internet-Draft (I-D). Anyone may submit an I-D to the IETF. This I-D is not endorsed by the IETF and has no formal standing in the IETF standards process." The sentence holds for every individual draft in the map, including those named inside an entry whose organisation is IETF: that field names the venue of the work item (a charter, a list, a BoF), not an endorsement of the drafts the entry mentions. The group and the date of each draft named in the map were read on the datatracker (2026-10-13 to 2026-10-16). From version 1.11 the date given for a revision is the one the datatracker records, in UTC; it can be a day later than the date printed in the text of the draft.
 
 ## How the entries are kept current
 
@@ -74,6 +74,47 @@ Changes verified by Friday evening enter the following Monday's release; a Monda
 Archive copies: snapshots of the cited sources were requested on 2026-10-14 from the Wayback Machine of the Internet Archive, and the failed ones were requested again, in part, on 2026-10-15. Of 576 distinct URLs of the entries and notes, 357 now have a snapshot (291 saved on request, 66 that already had a copy from 2026-10-01 or later), 211 failed (206 of them with an error of the service) and 8 were not requested (a login, a token, a placeholder or a Google Doc). Where a snapshot exists, `map.json` and the JSON of the entry carry it in an `archived` field next to the URL, and the entry page links it. A snapshot is a copy kept by a third party, taken at the time shown in its address; it is not the text read on the date of reading.
 
 **Changelog.**
+
+**1.11 (2026-12-28).** Three entries added (`agent-skills`, `mcp-skills`, `iso-tc321`); corrections and additions to the living version. Facts dated after Friday 2026-12-25 are deferred to 1.12, except corrections of the state of a source already cited.
+
+New entries:
+
+- `agent-skills`: the Agent Skills format (SKILL.md), hosted by AAIF. `mcp-skills`: the Skills extension of MCP (SEP-2640), at the Beta stage. `iso-tc321`: the ISO committee on transaction assurance in e-commerce and its technical report project on transactions assisted by generative AI; only data of state, read by the author in a browser.
+
+Corrections of state:
+
+- `ietf-wimse-aims`: the Workload Authorization Grant adopted by the working group (announced 2026-12-21); the Working Group Last Call on the architecture opened on 2026-12-14.
+- `ietf-agentproto`: the first interim held on 2026-12-16, the use cases milestone done, and the individual use cases draft marked as replaced by the group document.
+- `visa-tap`: the documentation moved to a new site, where the sentence on development and deployment is no longer found; quotes and matrix read again.
+- `browsers-webmcp`: the position of Mozilla on WebMCP (issue #1412), neutral since 2026-08-05, is positive since 2026-12-16; also in the seams.
+- `ucp`: pull request #1070 merged; the WebMCP binding (#1073) no longer marked draft and on the milestone 2027-03-30, also in `browsers-webmcp` and `w3c-webmcp-cg-report`.
+- `ard`: the author's pull request #116 closed. `ietf-dawn`: two interim meetings with a date. `ietf-vcon`: an expired draft and a replaced one marked as such. `emilia-protocol`: the first words of the status, which called two the drafts current on 2026-10-08.
+- Seams: the ARD discovery rule aligned to v1.0 in S1; an expired draft marked.
+
+Additions:
+
+- `ucp`: merges of 2026-12-19 to 2026-12-22, the notice of a breaking change (#1224), two new Tech Councils and three regional working groups.
+- `w3c-webmcp-cg-report`: the report of 2026-12-24 and five merged changes to the API; a census of sites that register WebMCP tools, by Akshit Gupta (figures of the author, not verified by this map).
+- `ietf-dawn`: draft-farrel-dawn-discovery-context-01, draft-farrel-dawn-terminology-09, draft-seethiraju-dawn-dan-02, draft-artamokhov-dawn-marketplace-discovery-04 and draft-yao-dawn-registrant-srp-00, from their texts. `ietf-dnsaid`: draft-ihsanullah-dnsid-02.
+- `ietf-agentproto`: draft-krishnamoorthy-killhook-00 (also in the section on stopping an agent), draft-agentproto-context-management-architecture-01, draft-nandakumar-agentproto-pace-02, draft-konda-agentproto-evaluation-state-03 and draft-luzhnov-ocx-00.
+- `ietf-audit`: draft-mih-scitt-agent-action-capsule-07, draft-romo-scitt-agentic-commerce-receipts-01 and two drafts by Anivar Aravind. `emilia-protocol`: three drafts of the same author.
+- `ietf-individual-seller-drafts`: draft-abbas-vrp-offer-verification-00, proposed in issue #39.
+- `ard`: draft-bu-dawn-ard-discovery-00. `mcp-server-card`: the work left before Server Cards ship (issue #62). `oidf-aauth`: four well-known names registered as provisional. `aaif-structure`: Agent Plugins accepted at the Growth stage. `trace`: unsigned plain records fail conformance at Level 0. `verifiable-intent`: read again, nothing changed.
+- Seams: Elementor lists a site's UCP profile in its ARD catalog (S1).
+- The repositories where the work is done, in five entries of groups: `ietf-agentproto`, `ietf-webbotauth`, `ietf-wimse-aims`, `w3c-agent-identity-registry-cg`, `w3c-ai-agent-protocol-cg`.
+- Quotes: of the thirteen not found in the saved copies of their sources, ten were corrected; three remain in records of earlier statuses that are kept verbatim (`kyapay`, two, and `ietf-dnsaid`).
+- Method: the dates of Internet-Drafts are those of the datatracker, in UTC.
+- Disclosure: three new lines among the author's interests; contributions of the author from 2026-12-19 to 2026-12-25, among them revision -02 of the Internet-Draft.
+- Calendar: the 60-day window moved to 2026-12-28; no row removed or added.
+- Versions: the version DOI of 1.10 (10.5281/zenodo.25477998) added to the list of versions.
+
+Deferred to 1.12:
+
+- Facts dated after 2026-12-25; the document of the WIMSE group for the Workload Authorization Grant, not yet posted; the next revision of draft-mozleywilliams-dawn-dnsaid, still -00.
+- OCSF, the OpenTelemetry conventions for generative AI and ODIS; schema.org pull request #5039; messages of the author to AAIF lists.
+- The review of quote attributions and of the Clarity Gate points that need a new reading; the content of the proposed Agentic Web charter; the source changes reported by the weekly freshness check, except those of Visa, FIDO and the HTTP payment authentication drafts.
+
+Not included, by decision: a separate entry for draft-luzhnov-ocx-00, draft-ashcroft-approval-record and draft-schrock-oauth-exact-action-identifiers.
 
 **1.10 (2026-12-21).** No entry added; corrections and additions to the living version. Facts dated after Friday 2026-12-18 are deferred to 1.11, except corrections of the state of a source already cited and a correction of the short Disclosure.
 

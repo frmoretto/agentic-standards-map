@@ -1,0 +1,63 @@
+id: agent-skills
+name: Agent Skills (SKILL.md format)
+org: AAIF
+kind: specification
+tier: context
+status: 'Open file format published at agentskills.io, contributed by Anthropic and hosted by AAIF, which accepted it "at the Impact stage" on 2026-10-27; its governance was adopted on 2026-11-04 and names two Lead Maintainers and five Core Maintainers. The specification has no numbered version: no release and no tag were found in the repository (2026-12-24).'
+status_as_of: 2026-12-24
+relevance: A skill is a directory with a SKILL.md file of instructions that an agent loads for a task; only the fields `name` and `description` are required, and author, version or source can appear only as free keys under `metadata`. The format is not about commerce, but shops and commerce platforms publish skills for agents, also through their MCP servers (see mcp-skills).
+committed_next:
+- what: A numbered Specification Proposal track for substantive changes, described in the governance document as future ("Once the project has a numbered Specification Proposal track").
+  when: undated
+  source: https://github.com/agentskills/agentskills/blob/main/GOVERNANCE.md
+  class: normative
+sources:
+- url: https://github.com/agentskills/agentskills/blob/main/docs/specification.mdx
+  read: 2026-12-24
+  class: normative
+- url: https://github.com/agentskills/agentskills/blob/main/GOVERNANCE.md
+  read: 2026-12-24
+  class: normative
+- url: https://github.com/agentskills/agentskills/blob/main/MAINTAINERS.md
+  read: 2026-12-24
+  class: normative
+- url: https://github.com/agentskills/agentskills/blob/main/CONTRIBUTING.md
+  read: 2026-12-24
+  class: normative
+- url: https://github.com/aaif/project-proposals/issues/47
+  read: 2026-12-24
+  class: decision
+overlaps:
+- mcp-skills
+- aaif-structure
+- lf-ai-catalog
+verified: 2026-12-28
+evidence:
+  read: 'On 2026-12-28: through gh, issue #727 and discussions #436, #618, #643 and #651 are still open, no release and no tag is listed, and the last commit is unchanged. On 2026-12-24, through gh, at commit 83021e2 of agentskills/agentskills: docs/specification.mdx, GOVERNANCE.md, MAINTAINERS.md and CONTRIBUTING.md in full; the lists of releases (0) and tags (0); proposal #47 of aaif/project-proposals with its comments; the text of discussions #181, #564, #618, #620, #632, #643, #651, #699 and #728, the first part of #436, and issues #46, #696 and #727.'
+  not_read: The guides for skill authors and client implementers, the skills-ref library, the Discord server, the other discussions.
+open_proposals:
+- what: 'Issue #727: defined meaning for the metadata keys version and updated.'
+  author: bpappin
+  date: 2026-12-21
+  state: open
+  url: https://github.com/agentskills/agentskills/issues/727
+- what: 'Discussion #436: optional declaration of the upstream sources of a skill, with a last-reviewed marker.'
+  author: IsmaelMartinez
+  date: 2026-06-25
+  state: open
+  url: https://github.com/agentskills/agentskills/discussions/436
+- what: 'Discussion #643: evaluation results for a skill, tied to its digest, in a separate document.'
+  author: napetrov
+  date: 2026-11-01
+  state: open
+  url: https://github.com/agentskills/agentskills/discussions/643
+- what: 'Discussion #651: C2PA Content Credentials to bind a skill to a verifiable publisher.'
+  author: mrappard
+  date: 2026-11-05
+  state: open
+  url: https://github.com/agentskills/agentskills/discussions/651
+- what: 'Discussion #618: extensions only under metadata, with keys prefixed by a domain.'
+  author: yordis
+  date: 2026-10-24
+  state: open
+  url: https://github.com/agentskills/agentskills/discussions/618

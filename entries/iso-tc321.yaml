@@ -1,0 +1,19 @@
+id: iso-tc321
+name: ISO/TC 321, Transaction assurance in E-commerce
+org: Other standards bodies
+kind: venue
+tier: context
+status: 'ISO technical committee created in 2018, with its secretariat at SAC (China), 19 participating members and 23 observing members; it has published 7 standards and has 8 under development. Two of its working groups are WG 5, AI application, and WG 6, Consumer rights protection. One project concerns transactions assisted by generative AI: ISO/CD TR 32114-1, edition 1, Part 1, on case studies, is at stage 30.20, with the consultation on the committee draft started.'
+status_as_of: 2026-12-28
+relevance: The committee works on e-commerce transactions, and this project takes case studies of transactions in which generative AI assists. It is a technical report, so an informative document that sets no requirements. The draft is not public and was not read for this map.
+sources:
+- url: https://www.iso.org/committee/7145156.html
+  read: 2026-12-28
+  class: statement
+- url: https://www.iso.org/standard/92556.html
+  read: 2026-12-28
+  class: decision
+verified: 2026-12-28
+evidence:
+  read: 'On 2026-12-28 the author of this map read the two pages of iso.org in a browser: the committee page (year of creation, secretariat, members, number of standards, working groups 5 and 6) and the project page (title, edition, stage). Only these data of state are reported, in the words of this map. The pages were not opened by automated tools and no copy of them was saved.'
+  not_read: The committee draft, which is not public; the other projects and standards of the committee; the scope texts of the committee and of the project, which are not reproduced or summarised here.

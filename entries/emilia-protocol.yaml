@@ -3,9 +3,9 @@ name: EMILIA Protocol (individual drafts and open-source gate)
 org: Independent
 kind: work-item
 tier: context
-status: 'Two individual Internet-Drafts by Iman Schrock (EMILIA Protocol, Inc.) were current on 2026-10-08: draft-schrock-ep-architecture-03 (2026-09-06, Informational) and draft-schrock-action-evidence-boundary-07 (2026-09-25, Informational). The Apache-2.0 repository emiliaprotocol/emilia-protocol was created on 2026-03-13.'
+status: 'Of the individual Internet-Drafts by Iman Schrock (EMILIA Protocol, Inc.), two were read on 2026-10-08: draft-schrock-ep-architecture-03 (2026-09-06, Informational) and draft-schrock-action-evidence-boundary-07 (2026-09-25, Informational). The Apache-2.0 repository emiliaprotocol/emilia-protocol was created on 2026-03-13.'
 status_as_of: 2026-10-08
-relevance: 'The architecture draft "composes the Canonical Action Identifier (CAID), Authorization Evidence Chain (AEC), and Action Evidence Boundary (AEB)" and says "A valid signature, a current credential, a satisfied evidence requirement, and an observed effect remain different facts." The README says "EMILIA Gate checks authority before a protected tool runs"; its example MCP payment server "refuses a call without approval, binds approval to the amount, currency, vendor, and destination", and the README calls the example "a local demonstration" with "a mock payment tool". The boundary draft refers to AP2 repeatedly (counts in the evidence). On 2026-10-06 Sumit Ahuja wrote on the AUDIT list that he and the author were writing an expected-record draft that cites the boundary draft; no such draft is found on the datatracker on 2026-11-23 (see ietf-audit). On the agentproto list the author pointed on 2026-10-03 to the repository''s response-loss example. AAIF Identity and Trust issue #13 compares MintID and Proofable; EMILIA does not appear in the comments of that issue read on 2026-10-08.'
+relevance: 'The architecture draft "composes the Canonical Action Identifier (CAID), Authorization Evidence Chain (AEC), and Action Evidence Boundary (AEB)" and says "A valid signature, a current credential, a satisfied evidence requirement, and an observed effect remain different facts." The README says "EMILIA Gate checks authority before a protected tool runs"; its example MCP payment server "refuses a call without approval, binds approval to the amount, currency, vendor, and destination", and the README calls the example "a local demonstration" with "a mock payment tool". The boundary draft refers to AP2 repeatedly (counts in the evidence). On 2026-10-06 Sumit Ahuja wrote on the AUDIT list that he and the author were writing an expected-record draft that cites the boundary draft; no such draft is found on the datatracker on 2026-11-23 (see ietf-audit). On the agentproto list the author pointed on 2026-10-03 to the repository''s response-loss example. AAIF Identity and Trust issue #13 compares MintID and Proofable; EMILIA does not appear in the comments of that issue read on 2026-10-08. draft-schrock-agent-operation-continuity-00 (2026-09-15, intended for the Standards Track, expires 2027-03-19; read 2026-12-28) sets requirements for replacing an agent''s executor when a request to a payment or other provider may already have been sent and its outcome is unknown: the replacement keeps the same operation and its unresolved evidence, and does not send the request again. It covers one coordination domain and defines no new receipt format; the only tests it reports are a local model and a synthetic provider by the same team. draft-schrock-ep-authorization-receipts-14 (2026-12-22, intended for the Standards Track, expires 2027-06-25; changes since -13 read 2026-12-28) adds that, when an approved action waits in a queue, the executor compares the operation at release with the approved action and checks time-dependent conditions again under its current policy. draft-schrock-webauthn-action-approval-01 (2026-12-23, Experimental, expires 2027-06-26; read in part 2026-12-28) covers a company asked to act for another, for example to change the bank account of a supplier it pays: it obtains the approver''s passkey-signed answer on that exact action, and asks the other company''s authority service whether the approver can still act for it. It withdraws the challenge construction of -00.'
 sources:
 - url: https://datatracker.ietf.org/doc/draft-schrock-ep-architecture/
   read: 2026-10-08
@@ -25,14 +25,23 @@ sources:
 - url: https://mailarchive.ietf.org/arch/msg/audit/RveBSBTLmpMzpU0BGHRfyVnoIt8/
   read: 2026-10-08
   class: third-party
+- url: https://www.ietf.org/archive/id/draft-schrock-agent-operation-continuity-00.txt
+  read: 2026-12-28
+  class: third-party
+- url: https://www.ietf.org/archive/id/draft-schrock-ep-authorization-receipts-14.txt
+  read: 2026-12-28
+  class: third-party
+- url: https://www.ietf.org/archive/id/draft-schrock-webauthn-action-approval-01.txt
+  read: 2026-12-28
+  class: third-party
 overlaps:
 - ietf-audit
 - ietf-agentproto
 - ap2
 seams:
 - S4
-verified: 2026-11-23
+verified: 2026-12-28
 evidence:
-  read: 'On 2026-12-14: no source was read again; the sentence on the expected-record draft was put in the past and dated from the record of ietf-audit (the AUDIT list message of 2026-10-06, read 2026-10-08 and added to sources; the datatracker name search of 2026-11-23). The texts of the architecture draft -03 and the boundary draft -07, the README and the repository metadata, and the comments of AAIF issue #13, read 2026-10-08.'
-  not_read: The CAID and EP-AEC drafts, the other drafts of the same author, the code of the repository beyond the README.
+  read: 'On 2026-12-28: the text of draft-schrock-agent-operation-continuity-00 in full; draft-schrock-ep-authorization-receipts-14 and draft-schrock-webauthn-action-approval-01 in part (see not_read). The status was corrected in its first words only: it called two the drafts current on 2026-10-08, while the datatracker records show others by the same author active on that date. On 2026-12-14: no source was read again; the sentence on the expected-record draft was put in the past and dated from the record of ietf-audit (the AUDIT list message of 2026-10-06, read 2026-10-08 and added to sources; the datatracker name search of 2026-11-23). The texts of the architecture draft -03 and the boundary draft -07, the README and the repository metadata, and the comments of AAIF issue #13, read 2026-10-08.'
+  not_read: The CAID and EP-AEC drafts, the drafts of the same author not named in this entry, the text of draft-schrock-ep-authorization-receipts-14 outside its abstract and the changes from -13, Appendix A of draft-schrock-webauthn-action-approval-01, the code of the repository beyond the README.
   not_found: 'Not found, 2026-10-08: EMILIA in the comments of AAIF issue #13 (7 comments).'

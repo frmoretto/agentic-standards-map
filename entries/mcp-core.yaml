@@ -37,6 +37,7 @@ overlaps:
 - mcp-server-card
 - lf-ai-catalog
 - a2a-core
+- mcp-skills
 seams:
 - S1
 verified: 2026-11-23

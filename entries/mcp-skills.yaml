@@ -1,0 +1,53 @@
+id: mcp-skills
+name: Skills over MCP (Skills extension, SEP-2640)
+org: AAIF
+kind: specification
+tier: context
+status: 'Official MCP extension (`io.modelcontextprotocol/skills`) at the Beta stage: SEP-2640 was merged on 2026-09-13 with status Final, and SEP-3392 lets a Beta extension make breaking changes. The extension defines how a server lists and serves Agent Skills; the format of the skill is left to agent-skills.'
+status_as_of: 2026-12-24
+relevance: 'A shop or a commerce platform can send an agent, with its tools, the instructions on how to use them: the implementations list of the working group, a community-maintained list, names servers of Shopify and of Salesforce B2C Commerce, and on 2026-12-24 the MCP server of the Greek price comparison site BestPrice returned one skill, bestprice-shopping, to the client agentic-standards-map-check. The specification requires hosts to treat this content as untrusted input and says of the file digests "Hosts MUST NOT treat a digest match as a security boundary"; user approval is required before a skill leads to code execution on the host, optional before it is loaded.'
+sources:
+- url: https://github.com/modelcontextprotocol/ext-skills/blob/main/specification/beta/skills.mdx
+  read: 2026-12-24
+  class: normative
+- url: https://github.com/modelcontextprotocol/ext-skills/blob/main/README.md
+  read: 2026-12-24
+  class: normative
+- url: https://github.com/modelcontextprotocol/ext-skills/blob/main/docs/decisions.md
+  read: 2026-12-24
+  class: decision
+- url: https://github.com/modelcontextprotocol/ext-skills/blob/main/docs/implementations.md
+  read: 2026-12-24
+  class: statement
+- url: https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2640
+  read: 2026-12-24
+  class: decision
+- url: https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/seps/3392-extension-lifecycle.md
+  read: 2026-12-24
+  class: normative
+- url: https://github.com/modelcontextprotocol/modelcontextprotocol/discussions/3502
+  read: 2026-12-24
+  class: statement
+- url: https://mcp.bestprice.gr/mcp
+  read: 2026-12-24
+  class: third-party
+overlaps:
+- agent-skills
+- mcp-core
+- mcp-server-card
+- shopify
+verified: 2026-12-28
+evidence:
+  read: 'On 2026-12-28: through gh, pull requests #142 and #183 of ext-skills are still open and the last commit is unchanged. On 2026-12-24, through gh, at commit 1556add of modelcontextprotocol/ext-skills: specification/beta/skills.mdx in full, the first part of docs/decisions.md (to the entry of 2026-07-16), the rows of docs/implementations.md found by a search for commerce terms, the beginning of README.md; the state of PR #2640; the abstract, the motivation and the table of stages of SEP-3392; the meeting notes of 2026-11-03 (discussion #3502, prepared by the group from an automatic transcript), where the meaning of a skill version is left to the Agent Skills specification. BestPrice: robots.txt (path /mcp allowed), then initialize, skills/list, resources/list and one resources/read by the client agentic-standards-map-check, no shopping tool called.'
+  not_read: The rest of the decision log and of the implementations list, docs/rationale.md, the archived documents, the servers of Shopify and Salesforce, the Discord channel.
+open_proposals:
+- what: 'Pull request #183: add the BestPrice server to the implementations list.'
+  author: phaistonian
+  date: 2026-12-02
+  state: open
+  url: https://github.com/modelcontextprotocol/ext-skills/pull/183
+- what: 'Pull request #142: change the approval requirements for loading a skill.'
+  author: loganaden
+  date: 2026-09-14
+  state: open
+  url: https://github.com/modelcontextprotocol/ext-skills/pull/142

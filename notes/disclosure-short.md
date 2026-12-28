@@ -12,9 +12,12 @@ The author of this map, Francesco Marinoni Moretto, has the following public int
 - Working paper: "Layered Agentic Retrieval" (LAR), SSRN, https://doi.org/10.2139/ssrn.6801118. It is a publisher-side proposal related to seam S1 (discovery layers) and to position statement #14 at the W3C/GS1 workshop.
 - Census of agentic surfaces: "Agentic surface census, 19 September 2026", Zenodo, https://doi.org/10.5281/zenodo.22893539; tool: https://github.com/frmoretto/ucp-probe
 - Atlas for Agents, a measurement of Italian accommodation (Puglia): https://atlasforagents.com/
-- Verification Lease: a technical note on Zenodo (all versions: https://doi.org/10.5281/zenodo.24861450) and the individual Internet-Draft draft-marinonimoretto-verification-lease (https://datatracker.ietf.org/doc/draft-marinonimoretto-verification-lease/; revision -01, read on 2026-12-21).
+- Verification Lease: a technical note on Zenodo (all versions: https://doi.org/10.5281/zenodo.24861450) and the individual Internet-Draft draft-marinonimoretto-verification-lease (https://datatracker.ietf.org/doc/draft-marinonimoretto-verification-lease/; revision -02, read on 2026-12-28).
 - Public repository frmoretto/shopify-dev-mcp-changelog (release notes for @shopify/dev-mcp, see entry `shopify`): https://github.com/frmoretto/shopify-dev-mcp-changelog
 - Independent advisory activity.
+- The author is an independent participant in the UCP for EMEA working group, announced on 2026-12-23 (Discussion #1306).
+- The author has an open pull request in anthropics/skills (#225, opened 2026-01-13), a repository separate from agentskills/agentskills, and is preparing work on skills.
+- In December 2026 the author asked UNI how to take part in the work of ISO/TC 321 from Italy, and offered the committee a case study.
 - Speaker at AGNTCon 2026 (San Jose), 2026-10-23, with the talk "Reading is Free, Spending is Not: What a Minimal Agent Learns Probing Live Ecommerce Endpoints" (program page read on 2026-10-13): https://events.linuxfoundation.org/agntcon-mcpcon-north-america/program/schedule/
 
 **Participation** (entries and seams affected)

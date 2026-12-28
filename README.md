@@ -8,7 +8,7 @@ Every statement is dated and points to a public source. The map makes no predict
 
 This map documents public standardisation activity, specifications and declared commitments. It does not measure market adoption, transaction volume, cross-protocol interoperability or the reliability of deployed implementations. Implementation claims are reported only where supported by dated public evidence and are not treated as evidence of interoperability.
 
-*Version 1.10 (2026-12-21) · site updated 2026-12-21. The map is updated as venues move; each entry carries its own read date.*
+*Version 1.11 (2026-12-28) · site updated 2026-12-28. The map is updated as venues move; each entry carries its own read date.*
 
 DOI (all versions): [10.5281/zenodo.23357361](https://doi.org/10.5281/zenodo.23357361)
 
@@ -68,7 +68,7 @@ Corrections and missing sources: [open an issue on the repository](https://githu
 
 ### How to cite
 
-Marinoni Moretto, F. (2026). Agentic Standards Map (Version 1.10) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25477998
+Marinoni Moretto, F. (2026). Agentic Standards Map (Version 1.11) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25477998
 
 Please cite the entry id, the date it was read and the DOI. To cite the map in general, use https://doi.org/10.5281/zenodo.23357361.
 

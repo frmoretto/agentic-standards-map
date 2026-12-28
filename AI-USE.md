@@ -5,7 +5,7 @@
 - **Parts concerned:** all entries, seams, appendices and the calendar. The introduction and the README were drafted with assistance and revised by the author.
 - **Who directed the work:** the author, who chose the scope and the rules, decided every change and checked every statement against its source.
 - **As of:** 2026-10-14.
-- **Version covered:** version 1.10; `map-bundle.md` at tag v1.10, sha256 e29e93a678b78b09cfe4e1dd1b2f25308cde272aac43eded999b04efe6505283.
+- **Version covered:** version 1.11; `map-bundle.md` at tag v1.11, sha256 22489ab14397615d18a8cc2f6765d252d25d893279b327e7e3b73d5348cb70a4.
 - **Review passes:** 2026-10-14: two separate model passes acted as adversarial reviewers of the full public site (snapshot c04592a); their findings were checked against sources before any change.
 - **Record:** drafts, prompts, research outputs, reviews and the change log, retained by the author.
 - No pass to remove traces of machine assistance was applied to this text.
@@ -17,7 +17,7 @@ The same declaration in a machine-readable form follows. It is illustrative, not
   "illustrative_only": true,
   "work": {
     "title": "Agentic Standards Map",
-    "version": { "file": "map-bundle.md", "sha256": "e29e93a678b78b09cfe4e1dd1b2f25308cde272aac43eded999b04efe6505283", "tag": "v1.10" }
+    "version": { "file": "map-bundle.md", "sha256": "22489ab14397615d18a8cc2f6765d252d25d893279b327e7e3b73d5348cb70a4", "tag": "v1.11" }
   },
   "as_of": "2026-10-14",
   "tools": [
