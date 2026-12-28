@@ -4,9 +4,9 @@
  "org": "AAIF",
  "kind": "specification",
  "tier": "core",
- "status": "Experimental extension of MCP: the README of the extension repository still reads \"not an accepted or official MCP extension\" (2026-10-13). SEP-2127 (PR #2127, \"MCP Server Cards - HTTP Server Discovery\", Extensions Track) was merged on 2026-10-06 (14:43 UTC, merge commit 0a11bf6) by a maintainer of the MCP repository; the Specification Enhancement Proposal (SEP) file, read 2026-10-13, carries \"Status: Final\" and says the full extension specification stays in the extension repository, graduating to a repository named ext-server-card on acceptance. The last commit of the extension repository on main is of 2026-08-12 (PR #47); latest activity read: issue #30 (2026-10-10, 9 comments).",
+ "status": "Experimental extension of MCP: the README of the extension repository still reads \"not an accepted or official MCP extension\" (2026-10-13). SEP-2127 (PR #2127, \"MCP Server Cards - HTTP Server Discovery\", Extensions Track) was merged on 2026-10-06 (14:43 UTC, merge commit 0a11bf6) by a maintainer of the MCP repository; the Specification Enhancement Proposal (SEP) file, read 2026-10-13, carries \"Status: Final\" and says the full extension specification stays in the extension repository, graduating to a repository named ext-server-card on acceptance. The last commit of the extension repository on main is of 2026-11-19 (PR #55; read 2026-12-28). Issue #62, opened on 2026-12-22 by a contributor, lists what remains before Server Cards ship: a conformance scenario still to be merged, the implementations in the official SDKs, most of them open pull requests, and the documentation site.",
  "status_as_of": "2026-10-13",
- "relevance": "A Server Card is \"a static metadata document that describes a remote MCP server enough for clients to discover and connect to it\"; cards \"intentionally omit primitive listings (tools, resources, prompts)\". docs/discovery.md says clients performing domain-level discovery SHOULD attempt to retrieve /.well-known/ai-catalog.json, whose entries of type application/mcp-server-card+json point to the cards. Commerce metadata was kept out of the card: in issue #27 (closed 2026-06-13) a member of the modelcontextprotocol organisation (GitHub author association MEMBER, read 2026-10-13) answered \"we do not intend to introduce MCP-specific patterns (like `_meta`) into the MCP Catalog\"; SEP-2007 (payment support, PR #2007 of the MCP repository, not merged) was closed on 2026-06-24 with a comment saying that it had not received a sponsor and \"is considered dormant\". The individual draft draft-morrison-mcp-dns-discovery-09 (Informational, dated 21 October 2026, posted 2026-10-22; text read 2026-11-02) defines DNS discovery for remote MCP servers: a TXT record at `_mcp.<domain>` gives the endpoint URL and transport and optionally an Ed25519 key, which a client checks against the server's TLS certificate, its RFC 9421 response signatures or the key declared in its Server Card (section 5.3.6); \"If verification fails, the client MUST treat the server as untrusted\". It also defines two other TXT records, `_org-alter.<domain>` and `_alter.<domain>`. It is not adopted by a WG and is not counted among the discovery paths on the home page; its author proposed this addition in issue #22 of this map's repository and states being a co-founder of ~alter, which publishes an `_mcp` record for its own domain. Revision -11 of the draft was posted on 2026-12-03 (datatracker, read 2026-12-07); the texts of -10 and -11 were not read, and the description above is of -09.",
+ "relevance": "A Server Card is \"a static metadata document that describes a remote MCP server enough for clients to discover and connect to it\"; cards \"intentionally omit primitive listings (tools, resources, prompts)\". docs/discovery.md says clients performing domain-level discovery SHOULD attempt to retrieve /.well-known/ai-catalog.json, whose entries of type application/mcp-server-card+json point to the cards. Commerce metadata was kept out of the card: in issue #27 (closed 2026-06-13) a member of the modelcontextprotocol organisation (GitHub author association MEMBER, read 2026-10-13) answered \"we do not intend to introduce MCP-specific patterns (like `_meta`) into the MCP Catalog\"; SEP-2007 (payment support, PR #2007 of the MCP repository, not merged) was closed on 2026-06-24 with a comment saying that it had not received a sponsor and \"is considered dormant\". The individual draft draft-morrison-mcp-dns-discovery-09 (Informational, dated 21 October 2026, posted 2026-10-22; text read 2026-11-02) defines DNS discovery for remote MCP servers: a TXT record at `_mcp.<domain>` gives the endpoint URL and transport and optionally an Ed25519 key, which a client checks against the server's TLS certificate, its RFC 9421 response signatures or the key declared in its Server Card (section 5.3.6); \"If verification fails, the client MUST treat the server as untrusted\". It also defines two other TXT records, `_org-alter.<domain>` and `_alter.<domain>`. It is not adopted by a WG and is not counted among the discovery paths on the home page; its author proposed this addition in issue #22 of this map's repository and states being a co-founder of ~alter, which publishes an `_mcp` record for its own domain. The description above is of -09. Revision -11 (2026-12-03, text read 2026-12-22) keeps the key check, now in section 5.3.7, with the same sentence, but the record at `_mcp.<domain>` becomes an SVCB record that only points to the endpoint, with a companion TXT record for the other fields (a TXT record alone stays possible), and DNSSEC validation is required for the `_alter` envelope record; the text of -10 was not read. The individual draft draft-jakab-dawn-agent-discovery-mdns-01 (2026-10-28, text read 2026-12-22) describes how to announce MCP servers on a local network through DNS-SD, with the subtype `_mcp` (see ietf-dawn).",
  "committed_next": [
   {
    "what": "Roadmap (PR #47, merged 2026-08-12): graduate the Server Card as an official MCP extension, then static primitives (#30) and authentication (#13).",
@@ -76,9 +76,24 @@
    "class": "statement"
   },
   {
+   "url": "https://www.ietf.org/archive/id/draft-morrison-mcp-dns-discovery-11.txt",
+   "read": "2026-12-22",
+   "class": "third-party"
+  },
+  {
+   "url": "https://www.ietf.org/archive/id/draft-jakab-dawn-agent-discovery-mdns-01.txt",
+   "read": "2026-12-22",
+   "class": "third-party"
+  },
+  {
+   "url": "https://github.com/modelcontextprotocol/ext-server-card/issues/62",
+   "read": "2026-12-28",
+   "class": "third-party"
+  },
+  {
    "url": "https://datatracker.ietf.org/doc/draft-morrison-mcp-dns-discovery/",
    "archived": "https://web.archive.org/web/20261014085255/https://datatracker.ietf.org/doc/draft-morrison-mcp-dns-discovery/",
-   "read": "2026-12-07",
+   "read": "2026-12-22",
    "class": "third-party"
   },
   {
@@ -108,14 +123,15 @@
   "lf-ai-catalog",
   "a2a-discovery",
   "ard",
-  "mcp-core"
+  "mcp-core",
+  "mcp-skills"
  ],
  "seams": [
   "S1"
  ],
- "verified": "2026-12-14",
+ "verified": "2026-12-28",
  "evidence": {
-  "read": "On 2026-12-14, through gh: PR #2007 of modelcontextprotocol/modelcontextprotocol (state, merged, closed_at, labels, events and comments). The word dormant is in the closing comment of 2026-06-24 and not in issue #27, which the relevance named just before it; the relevance now names PR #2007, added to quoted_pages. The PR has labels proposal and SEP and no label dormant. On 2026-12-07: the datatracker API record of draft-morrison-mcp-dns-discovery (-11 of 2026-12-03; text not read). On 2026-11-30: the datatracker API record of draft-morrison-mcp-dns-discovery (still -10 of 2026-11-18; text not read). The source URL of the -09 text is kept as it is: the description and the quote in the relevance are of -09, the text that was read. On 2026-11-23: the datatracker record (doc.json) of draft-morrison-mcp-dns-discovery (-10 of 2026-11-18; text not read). On 2026-11-02: the text of draft-morrison-mcp-dns-discovery-09 (abstract, sections 5.3 and 5.3.6) and issue #22 of this map's repository (proposal and disclosure). On 2026-10-19: the charter page of the Server Card Working Group in the MCP governance pages (last modified 2026-06-16), \"Charter for the MCP Server Card Working Group\", which names SEP-2127 and ext-server-card, and aaif.io/projects (Model Context Protocol listed). The org follows from these two pages; neither the charter page nor the extension README names AAIF. The change was proposed for the map in issue #10 (2026-10-18) by zeroasterisk, who disclosed: \"Proposer works at Google (Google contributed A2A to the Linux Foundation and donated AP2 to the FIDO Alliance); member of the AAIF Technical Steering Committee. No commercial interest in this map.\" On 2026-10-13: PR #2127 with its labels and files, the SEP file seps/2127-mcp-server-cards.md, the README of the extension repository and the state of PR #47 and issues #13, #30, #43, #44, #48 and #50. ext-server-card: README, discovery.md, all issues and PRs in full; core repository since 2026-01-01: PR #2127, notes, Discussions #2831, #2896.",
+  "read": "On 2026-12-28: through gh, issue #62 of ext-server-card and the latest commits on main. The sentence on draft-jakab-dawn-agent-discovery-mdns-01 rests on the reading of 2026-12-22 recorded in ietf-dawn. The rest of the status was not read again, so status_as_of is unchanged. On 2026-12-22: the datatracker API record of draft-morrison-mcp-dns-discovery (still -11 of 2026-12-03) and the text of -11: abstract, section 4, sections 5.3.1 to 5.3.7, and a text search for the sentence quoted from -09 (present), RFC 9421, Server Card and Ed25519. On 2026-12-14, through gh: PR #2007 of modelcontextprotocol/modelcontextprotocol (state, merged, closed_at, labels, events and comments). The word dormant is in the closing comment of 2026-06-24 and not in issue #27, which the relevance named just before it; the relevance now names PR #2007, added to quoted_pages. The PR has labels proposal and SEP and no label dormant. On 2026-12-07: the datatracker API record of draft-morrison-mcp-dns-discovery (-11 of 2026-12-03; text not read). On 2026-11-30: the datatracker API record of draft-morrison-mcp-dns-discovery (still -10 of 2026-11-18; text not read). The source URL of the -09 text is kept as it is: the description and the quote in the relevance are of -09, the text that was read. On 2026-11-23: the datatracker record (doc.json) of draft-morrison-mcp-dns-discovery (-10 of 2026-11-18; text not read). On 2026-11-02: the text of draft-morrison-mcp-dns-discovery-09 (abstract, sections 5.3 and 5.3.6) and issue #22 of this map's repository (proposal and disclosure). On 2026-10-19: the charter page of the Server Card Working Group in the MCP governance pages (last modified 2026-06-16), \"Charter for the MCP Server Card Working Group\", which names SEP-2127 and ext-server-card, and aaif.io/projects (Model Context Protocol listed). The org follows from these two pages; neither the charter page nor the extension README names AAIF. The change was proposed for the map in issue #10 (2026-10-18) by zeroasterisk, who disclosed: \"Proposer works at Google (Google contributed A2A to the Linux Foundation and donated AP2 to the FIDO Alliance); member of the AAIF Technical Steering Committee. No commercial interest in this map.\" On 2026-10-13: PR #2127 with its labels and files, the SEP file seps/2127-mcp-server-cards.md, the README of the extension repository and the state of PR #47 and issues #13, #30, #43, #44, #48 and #50. ext-server-card: README, discovery.md, all issues and PRs in full; core repository since 2026-01-01: PR #2127, notes, Discussions #2831, #2896.",
   "not_read": "Issue #1649 comments, Core Maintainer meetings, external links.",
   "not_found": "Not found there (2026-10-03): GTIN, GS1."
  },
@@ -162,6 +178,6 @@
   }
  ],
  "url": "https://frmoretto.github.io/agentic-standards-map/entries/mcp-server-card.html",
- "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/cd1c6171c275f3f54f061288103d5f722d33cc68/entries/mcp-server-card.yaml",
+ "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/c0d060fc526d334870aa3f1fb7aa06373f1cac15/entries/mcp-server-card.yaml",
  "licence": "https://creativecommons.org/licenses/by/4.0/"
 }

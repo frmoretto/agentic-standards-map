@@ -98,7 +98,8 @@
  ],
  "overlaps": [
   "ucp",
-  "browsers-webmcp"
+  "browsers-webmcp",
+  "mcp-skills"
  ],
  "seams": [
   "S1",
@@ -111,6 +112,6 @@
   "not_found": "Not found, 2026-10-08: setup.shopify.com in the shopify.dev pages read (the MCP developer page and the changelog index); a page of Shopify describing the merchant MCP. Not found in the README, SKILL.md and transactions.md of Shopify/shop at d1e8c7c (2026-10-13): beta, preview, experimental, a list of supported countries, and a confirmation sent to the shopper on a durable medium."
  },
  "url": "https://frmoretto.github.io/agentic-standards-map/entries/shopify.html",
- "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/cd1c6171c275f3f54f061288103d5f722d33cc68/entries/shopify.yaml",
+ "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/c0d060fc526d334870aa3f1fb7aa06373f1cac15/entries/shopify.yaml",
  "licence": "https://creativecommons.org/licenses/by/4.0/"
 }

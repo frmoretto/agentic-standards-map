@@ -4,14 +4,14 @@
  "org": "W3C",
  "kind": "specification",
  "tier": "context",
- "status": "Draft Community Group Report, dated 9 October 2026 on the page read on 2026-10-13 (2026-09-30 on 2026-10-03), no numbered version; on 2026-10-08 PR #338, \"Remove declarative API from spec\", was merged (after that merge the specification focused on the imperative registerTool() API, read 2026-10-13); the draft Agentic Web Working Group (WG) charter lists WebMCP as its normative deliverable (since the charter revision of 2026-10-29, a943ce5, as the initial input of its Site Capabilities for Agents deliverable). At TPAC, the Web Machine Learning CG meeting of 2026-10-27 recorded resolutions (draft minutes, read 2026-11-09), among them: to explore making the API \"a more generic communication tool\"; agreement on the ModelContextClient API shape (issue #227); \"Declarative WebMCP work continues in the explainer form within this repo, advancement to spec stage will be considered once implementation experience is available\"; and that general \"Web Security and Privacy Guidance for Agent Implementers\" belongs in a group chartered for that work. Read 2026-11-16: the report published on 2026-11-13 (gh-pages commit 7e35079) is dated 13 November 2026; among the pull requests merged into main since 2026-10-13 are #326 (2026-10-27), \"Document cross-origin tool exposure and two-sided opt-in in Section 6.3.4\", and #254 (2026-11-02), which adds `outputSchema` to `ModelContextTool` and `RegisteredTool`.",
+ "status": "Draft Community Group Report, dated 9 October 2026 on the page read on 2026-10-13 (2026-09-30 on 2026-10-03), no numbered version; on 2026-10-08 PR #338, \"Remove declarative API from spec\", was merged (after that merge the specification focused on the imperative registerTool() API, read 2026-10-13); the draft Agentic Web Working Group (WG) charter lists WebMCP as its normative deliverable (since the charter revision of 2026-10-29, a943ce5, as the initial input of its Site Capabilities for Agents deliverable). At TPAC, the Web Machine Learning CG meeting of 2026-10-27 recorded resolutions (draft minutes, read 2026-11-09), among them: to explore making the API \"a more generic communication tool\"; agreement on the ModelContextClient API shape (issue #227); \"Declarative WebMCP work continues in the explainer form within this repo, advancement to spec stage will be considered once implementation experience is available\"; and that general \"Web Security and Privacy Guidance for Agent Implementers\" belongs in a group chartered for that work. Read 2026-11-16: the report published on 2026-11-13 (gh-pages commit 7e35079) is dated 13 November 2026; among the pull requests merged into main since 2026-10-13 are #326 (2026-10-27), \"Document cross-origin tool exposure and two-sided opt-in in Section 6.3.4\", and #254 (2026-11-02), which adds `outputSchema` to `ModelContextTool` and `RegisteredTool`. The report is dated 24 December 2026 (read 2026-12-28). Merged since 2026-12-18: tool execution moves from the model context to the tool itself (PR #420); the permissions policy `tools` is replaced by `tool-composition` (PR #433); the tool activation and cancel events are removed (PR #438); the boolean tool annotations are replaced by hints with named values (PR #407); the exposure attributes are renamed (PR #439).",
  "status_as_of": "2026-11-13",
- "relevance": "Draft: \"The WebMCP API enables web applications to provide JavaScript-based tools to AI agents.\"; an editor wrote on 2026-09-25 that identity and delegation proposals \"are beyond the scope of the simple WebMCP API\". UCP has a draft WebMCP transport binding (PR #1073, opened 2026-11-11, open and draft on 2026-12-07, on the milestone of the next version cut, titled 2026-12-08 until it was renamed 2027-01-07); see ucp.",
+ "relevance": "Draft: \"The WebMCP API enables web applications to provide JavaScript-based tools to AI agents.\"; an editor wrote on 2026-09-25 that identity and delegation proposals \"are beyond the scope of the simple WebMCP API\". UCP has a proposed WebMCP transport binding (PR #1073, opened 2026-11-11, open on 2026-12-28, no longer marked draft on GitHub, on the milestone 2027-03-30); see ucp. A census by Akshit Gupta (docs/webmcp-census.md in akshit9162/rayo, commit a882d37 of 2026-12-24, read 2026-12-28) loaded 717 live addresses found through GitHub code search and a hand-kept list on 2026-12-22: 303 sites registered at least one tool, 2,892 tools in all, with a median of 5 per site. In a second run on 2026-12-23 that looked at all frames, 302 sites registered 2,958 tools and none was in a cross-origin frame. 17 of the 303 sites declare an output schema. In an accessibility check that reached 294 sites, 22 had tools declared in HTML forms. The document states its limits: one load per site, a test stub that accepts any registration, and results of the checks per site that are kept local; its sample starts from public code and not from the web at large. The figures are the author's and were not verified by this map.",
  "sources": [
   {
    "url": "https://webmachinelearning.github.io/webmcp/",
    "archived": "https://web.archive.org/web/20261008115750/https://webmachinelearning.github.io/webmcp/",
-   "read": "2026-10-02",
+   "read": "2026-12-28",
    "class": "normative"
   },
   {
@@ -24,6 +24,36 @@
    "url": "https://github.com/webmachinelearning/webmcp/pull/338",
    "archived": "https://web.archive.org/web/20261008115307/https://github.com/webmachinelearning/webmcp/pull/338",
    "read": "2026-10-13",
+   "class": "decision"
+  },
+  {
+   "url": "https://github.com/akshit9162/rayo/blob/a882d37/docs/webmcp-census.md",
+   "read": "2026-12-28",
+   "class": "third-party"
+  },
+  {
+   "url": "https://github.com/webmachinelearning/webmcp/pull/439",
+   "read": "2026-12-28",
+   "class": "decision"
+  },
+  {
+   "url": "https://github.com/webmachinelearning/webmcp/pull/438",
+   "read": "2026-12-28",
+   "class": "decision"
+  },
+  {
+   "url": "https://github.com/webmachinelearning/webmcp/pull/433",
+   "read": "2026-12-28",
+   "class": "decision"
+  },
+  {
+   "url": "https://github.com/webmachinelearning/webmcp/pull/420",
+   "read": "2026-12-28",
+   "class": "decision"
+  },
+  {
+   "url": "https://github.com/webmachinelearning/webmcp/pull/407",
+   "read": "2026-12-28",
    "class": "decision"
   },
   {
@@ -54,7 +84,7 @@
   },
   {
    "url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1073",
-   "read": "2026-12-07",
+   "read": "2026-12-28",
    "class": "third-party"
   }
  ],
@@ -67,9 +97,9 @@
  "seams": [
   "S3"
  ],
- "verified": "2026-12-07",
+ "verified": "2026-12-28",
  "evidence": {
-  "read": "On 2026-12-07, through gh: UCP PR #1073 (state, draft, milestone and its milestone events) and milestone 4 of the UCP repository (title and due date 2027-01-07). On 2026-11-23, through gh: UCP PR #1073 (state, draft, milestone). On 2026-11-16,: the date in index.html of the gh-pages branch at 7e35079 (2026-11-13, built from PR #381) and the titles and merge dates of the 14 pull requests merged into main from 2026-10-13 to 2026-11-13 (#337, #345, #347, #350, #352, #334, #326, #254, #371, #269, #380, #382, #383, #381); the texts of the pull requests were not read, only their titles. On 2026-11-09: the draft minutes of the WebML CG meeting of 2026-10-27 (resolutions). On 2026-10-13: the draft report page and the latest commits of the repository (to 2026-10-09), PR #338 and issues #65, #192 and #257. Repository webmachinelearning/webmcp (titles of all items, about 45 in full) and public-webmachinelearning from 2026-08-14 to 2026-10-01, read on 2026-10-03; WebKit issue #670.",
+  "read": "On 2026-12-28: the date on the report page; through gh, webmachinelearning/webmcp PRs #407, #420, #433, #438 and #439 (descriptions and merge dates), UCP PR #1073 (state, milestone 2027-03-30) and docs/webmcp-census.md of akshit9162/rayo at commit a882d37, in full. The rest of the status was not read again, so status_as_of is unchanged. On 2026-12-07, through gh: UCP PR #1073 (state, draft, milestone and its milestone events) and milestone 4 of the UCP repository (title and due date 2027-01-07). On 2026-11-23, through gh: UCP PR #1073 (state, draft, milestone). On 2026-11-16,: the date in index.html of the gh-pages branch at 7e35079 (2026-11-13, built from PR #381) and the titles and merge dates of the 14 pull requests merged into main from 2026-10-13 to 2026-11-13 (#337, #345, #347, #350, #352, #334, #326, #254, #371, #269, #380, #382, #383, #381); the texts of the pull requests were not read, only their titles. On 2026-11-09: the draft minutes of the WebML CG meeting of 2026-10-27 (resolutions). On 2026-10-13: the draft report page and the latest commits of the repository (to 2026-10-09), PR #338 and issues #65, #192 and #257. Repository webmachinelearning/webmcp (titles of all items, about 45 in full) and public-webmachinelearning from 2026-08-14 to 2026-10-01, read on 2026-10-03; WebKit issue #670.",
   "not_read": "Minutes pages, section 6.2 of the specification, items #165, #204, #255, #272, #273 and #312 in full."
  },
  "open_proposals": [
@@ -83,6 +113,6 @@
   }
  ],
  "url": "https://frmoretto.github.io/agentic-standards-map/entries/w3c-webmcp-cg-report.html",
- "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/cd1c6171c275f3f54f061288103d5f722d33cc68/entries/w3c-webmcp-cg-report.yaml",
+ "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/c0d060fc526d334870aa3f1fb7aa06373f1cac15/entries/w3c-webmcp-cg-report.yaml",
  "licence": "https://creativecommons.org/licenses/by/4.0/"
 }

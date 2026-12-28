@@ -6,13 +6,13 @@
  "tier": "core",
  "status": "The IESG approved the DAWN charter on 2026-10-22 and the Working Group (WG) is active: the datatracker group history of that day records \"Charter approved, group active\", and the group page lists the approved charter as charter-ietf-dawn-01, posted on 2026-10-22 after charter revisions 00-11 and 00-12 (read 2026-10-23). Chairs: Dapeng Liu and Frank Brockners; technical advisor: Kehan Yao; Area Director: Éric Vyncke (Internet Area). The group history records \"Chair changed to Dapeng Liu, Frank Brockners from Adrian Farrel, Wes Hardaker\": Adrian Farrel and Wes Hardaker chaired the group while it was a BoF and a proposed WG, and were named as chairs of the proposed WG in the WG Review announcement of 2026-10-09. The approved charter says: \"The DAWN working group will coordinate with WIMSE and OAUTH WGs as well as other WGs related to DNS (e.g., DNSSD), discovery, identities, or AI (e.g., AGENTPROTO). It will also coordinate with external standards bodies as necessary.\" Before the approval: the group changed from BoF to Proposed on 2026-08-24; charter 00-09 was on the IESG ballot in early October; charter 00-10 was in external review from 2026-10-09, with comments to the IESG due by 2026-10-19, and was on the agenda of the IESG telechat of 2026-10-22; on 2026-10-22 the \"Approve\" ballot was closed and the charter state changed to Approved. The session at IETF 127 was held on 2026-11-19 (datatracker recording record); all drafts on its agenda (agenda-127-dawn-09) were individual submissions, and no draft-ietf-dawn document exists on the datatracker on 2026-11-23. A poll in the session favoured considering interim meetings in January or February 2027 (datatracker poll record); no interim was scheduled on the datatracker on 2026-11-23, and no minutes were posted there by then.",
  "status_as_of": "2026-11-23",
- "relevance": "DAWN is chartered to standardise how a client discovers \"public properties of AI resources\", so it is the IETF venue where a seller's agent surface would be found. The charter gives three deployment contexts with one example each (approved charter charter-ietf-dawn-01, read on the datatracker on 2026-10-23; the same examples as in charter 00-10): for the local network \"within the local network, e.g., discover all agents in this shop;\", and for the public Internet \"between cooperating parties with trust relationships over the public Internet, e.g., discover all agents of example.org, for all its customers/members.\". The WG \"will also specify the minimum public discovery information (e.g., type, reachability information, communication protocol, services).\"; commerce as a scope item: not found in the approved charter charter-ietf-dawn-01, read 2026-10-23 (commerce, merchant, transaction, payment and purchase do not occur; \"shop\" occurs once, in the local network example \"within the local network, e.g., discover all agents in this shop;\"), nor in charter 00-10 (2026-10-13) and charter 00-08 (2026-10-03). On 2026-10-05 the INT Area Director wrote, on a request for a non-WG mailing list for DNS records under underscore labels that carry keys, key commitments or references to them, \"While a mailing list will be created, I would like to push back on its name as it misses link to DNS\"; the requester proposed the name dns-underscore-keys. An individual survey, draft-jimenez-dawn-discovery-landscape-00 (2026-07-03), compares discovery mechanisms from the IETF, AAIF, 3GPP and open-source projects and lists eight gaps, among them \"Well-Known Namespace Pressure\"; a text search of it finds no occurrence of AI Catalog, Agentic Resource Discovery (ARD), UCP or commerce (2026-10-06). The individual draft draft-zhang-dawn-agent-discovery-framework proposed a two-layer federated architecture in revision -07 (2026-10-15, text read 2026-10-16); revisions -08 (2026-10-19) and -09 (2026-10-21) followed (datatracker, 2026-10-23), then -10 of 2026-11-23 (datatracker, read 2026-11-30); the texts after -07 were not read. The individual draft draft-jakab-dawn-agent-discovery-mdns (revision -00 of 2026-07-06; revision -01 of 2026-10-28, datatracker, read 2026-11-02) describes how Multicast DNS (mDNS) and DNS-Based Service Discovery (DNS-SD) can be used to advertise and discover agents on a local link; it is an individual Internet-Draft, not a document of the WG, and one of its two authors, Frank Brockners, has been a chair of DAWN since 2026-10-22. A second individual draft, draft-moussa-dawn-gap-analysis-01 (Moussa, Akhavain, 2026-06-12), is a gap analysis and applicability statement that maps existing discovery mechanisms to the DAWN problem statement and requirements; a text search of it finds no occurrence of AI Catalog, ARD, UCP or commerce (2026-10-06). The individual draft draft-kay-dawn-use-cases-01 (2026-09-10) names Agentic Resource Discovery as a possible interface to a provider's catalogue in a broadcast use case and adds: \"ARD is an illustrative option; protocol choice remains open.\" Revision -02 of that draft was posted on 2026-11-17 (datatracker, read 2026-11-23); its text was not read. The IETF Chair announced on 2026-10-02 that an INT Area Director resigned from the IESG as of 2026-10-01 and that the other co-AD for the INT area is the primary point of contact for the area; the datatracker lists that Area Director as responsible Area Director (AD) for DAWN (2026-10-03). On 2026-10-07 an IESG member entered a Yes with comments on 00-09 that asked the charter to say that the protocol specifications normatively define the minimum discovery information, that the WG is \"expected to converge on one mechanism per deployment context\", and that \"discovering where a catalog is lives in DAWN, and what a catalog contains doesn't\"; the member also asked whether DAWN defines how agents are named, and that DNSSD, DNSOP and AgentProto be named in the coordination text. The approved charter names DNSSD and AGENTPROTO in its coordination text and does not name DNSOP; the two quoted sentences are not in it (read 2026-10-23). On the list thread \"DAWN Coordination: Discovery Information and Trust Artifact Pointers\" Girish Konda wrote on 2026-10-07 that a reference that does not resolve, one blocked by the discovering entity's own retrieval policy, and one that resolves with the record absent are three causes: \"All three end as no discovery result, and they have different owners and different retries.\" On 2026-10-12 a participant who states that they are a co-author of three individual drafts in this space wrote to the IESG on the DAWN list in reply to the WG Review thread \"I support chartering DAWN as written in charter-ietf-dawn-00-10\", and gave as a reason for keeping identity management of agents out of the first phase \"Discovery has to work before anyone argues about who the discovered thing is\". Individual drafts read on 2026-11-02 (datatracker and text): draft-king-dawn-requirements-02 (2026-10-19) defines requirements for DAWN; draft-artamokhov-dawn-marketplace-discovery-01 (2026-10-30, intended Standards Track) defines a JSON discovery document at the well-known URI /.well-known/agent-marketplace that points to a capability index's signed catalogue, and its implementation status section lists a reference implementation on six indexes \"operated by the author or affiliated parties\" and further implementations by the same author; draft-artamokhov-dawn-index-federation-01 (2026-10-30, Experimental) describes how such indexes discover and admit each other and says \"No implementation of this document by another party is known.\"; draft-dinuzzo-best-protocol-02 (2026-10-30, Informational) has services describe their commands and events through a manifest at \"/.well-known/best\". None of them is a WG document, and none is counted among the discovery paths on the home page. Later revisions on the datatracker (read 2026-11-09; texts not read): marketplace-discovery -02 and -03 (2026-11-02), best-protocol -03 (2026-11-02); index-federation is still at -01. Further individual drafts on the DAWN agenda for IETF 127 (agenda revision -07, 2026-11-06): draft-farrel-dawn-terminology-07 (2026-11-02; revision -08 of 2026-12-10 is on the datatracker, read 2026-12-14, text not read), \"terminology for Discovery of Agents With Names (DAWN)\"; draft-cui-dawn-mdi-model-02 (2026-11-02, after -01 of 2026-11-01; revision -03 of 2026-11-19 is on the datatracker, read 2026-11-23, text not read); draft-seethiraju-dawn-dan-01 (2026-10-30; revision -02 of 2026-12-10 is on the datatracker, read 2026-12-14, text not read), DNS resource records AIDISCA and AIINDEX for agent discovery; and the three ARD drafts of 2026-10-30 (see `ard`). Working group documents: none on 2026-10-23, none on 2026-11-02, none on 2026-11-09, none on 2026-11-23 (datatracker). The datatracker lists no draft-ietf-dawn document; every draft named in this entry is an individual Internet-Draft with no stream, and none has been adopted by the WG.",
+ "relevance": "DAWN is chartered to standardise how a client discovers \"public properties of AI resources\", so it is the IETF venue where a seller's agent surface would be found. The charter gives three deployment contexts with one example each (approved charter charter-ietf-dawn-01, read on the datatracker on 2026-10-23; the same examples as in charter 00-10): for the local network \"within the local network, e.g., discover all agents in this shop;\", and for the public Internet \"between cooperating parties with trust relationships over the public Internet, e.g., discover all agents of example.org, for all its customers/members.\". The WG \"will also specify the minimum public discovery information (e.g., type, reachability information, communication protocol, services).\"; commerce as a scope item: not found in the approved charter charter-ietf-dawn-01, read 2026-10-23 (commerce, merchant, transaction, payment and purchase do not occur; \"shop\" occurs once, in the local network example \"within the local network, e.g., discover all agents in this shop;\"), nor in charter 00-10 (2026-10-13) and charter 00-08 (2026-10-03). On 2026-10-05 the INT Area Director wrote, on a request for a non-WG mailing list for DNS records under underscore labels that carry keys, key commitments or references to them, \"While a mailing list will be created, I would like to push back on its name as it misses link to DNS\"; the requester proposed the name dns-underscore-keys. An individual survey, draft-jimenez-dawn-discovery-landscape-00 (2026-07-03), compares discovery mechanisms from the IETF, AAIF, 3GPP and open-source projects and lists eight gaps, among them \"Well-Known Namespace Pressure\"; a text search of it finds no occurrence of AI Catalog, Agentic Resource Discovery (ARD), UCP or commerce (2026-10-06). The individual draft draft-zhang-dawn-agent-discovery-framework proposed a two-layer federated architecture in revision -07 (2026-10-15, text read 2026-10-16); in revision -10 (2026-11-23, after -08 and -09 of October; text read 2026-12-22) the two layers remain, mDNS and infrastructure-assisted registration collect agent information on each local network, and discovery across domains has as its baseline the publication of policy-approved information in authoritative DNS zones, with resolution on demand. The individual draft draft-jakab-dawn-agent-discovery-mdns (revision -00 of 2026-07-06; revision -01 of 2026-10-28, text read 2026-12-22) describes how Multicast DNS (mDNS) and DNS-Based Service Discovery (DNS-SD) can be used to advertise and discover agents on a local link; revision -01 adds an instantiation for MCP servers beside the one for A2A, discovery across the links of a managed network through mDNS gateways, the Discovery Proxy or registration with SRP, and, among its use cases, the agent of a visitor who joins the network of a shop, venue or office; it is an individual Internet-Draft, not a document of the WG, and one of its two authors, Frank Brockners, has been a chair of DAWN since 2026-10-22. A second individual draft, draft-moussa-dawn-gap-analysis-01 (Moussa, Akhavain, 2026-06-12), is a gap analysis and applicability statement that maps existing discovery mechanisms to the DAWN problem statement and requirements; a text search of it finds no occurrence of AI Catalog, ARD, UCP or commerce (2026-10-06); the draft expired on 2026-12-14 with no later revision (datatracker, read 2026-12-22). The individual draft draft-kay-dawn-use-cases names Agentic Resource Discovery as a possible interface to a provider's catalogue in a broadcast use case, in revision -01 (2026-09-10) and in revision -02 (2026-11-17, text read 2026-12-22), and adds: \"ARD is an illustrative option; protocol choice remains open.\" Revision -02 moves the scenarios into the body of the document and adds two, discovery from the guest network that a visitor has joined and infrastructure-assisted discovery in a managed enterprise network. The IETF Chair announced on 2026-10-02 that an INT Area Director resigned from the IESG as of 2026-10-01 and that the other co-AD for the INT area is the primary point of contact for the area; the datatracker lists that Area Director as responsible Area Director (AD) for DAWN (2026-10-03). On 2026-10-07 an IESG member entered a Yes with comments on 00-09 that asked the charter to say that the protocol specifications normatively define the minimum discovery information, that the WG is \"expected to converge on one mechanism per deployment context\", and that \"discovering where a catalog is lives in DAWN, and what a catalog contains doesn't\"; the member also asked whether DAWN defines how agents are named, and that DNSSD, DNSOP and AgentProto be named in the coordination text. The approved charter names DNSSD and AGENTPROTO in its coordination text and does not name DNSOP; the two quoted sentences are not in it (read 2026-10-23). On the list thread \"DAWN Coordination: Discovery Information and Trust Artifact Pointers\" Girish Konda wrote on 2026-10-07 that a reference that does not resolve, one blocked by the discovering entity's own retrieval policy, and one that resolves with the record absent are three causes: \"All three end as no discovery result, and they have different owners and different retries.\" On 2026-10-12 a participant who states that they are a co-author of three individual drafts in this space wrote to the IESG on the DAWN list in reply to the WG Review thread \"I support chartering DAWN as written in charter-ietf-dawn-00-10\", and gave as a reason for keeping identity management of agents out of the first phase \"Discovery has to work before anyone argues about who the discovered thing is\". Individual drafts read on 2026-11-02 (datatracker and text): draft-king-dawn-requirements-02 (2026-10-19) defines requirements for DAWN; draft-artamokhov-dawn-marketplace-discovery-01 (2026-10-30, intended Standards Track) defines a JSON discovery document at the well-known URI /.well-known/agent-marketplace that points to a capability index's signed catalogue, and its implementation status section lists a reference implementation on six indexes \"operated by the author or affiliated parties\" and further implementations by the same author; draft-artamokhov-dawn-index-federation-01 (2026-10-30, Experimental) describes how such indexes discover and admit each other and says \"No implementation of this document by another party is known.\"; draft-dinuzzo-best-protocol-02 (2026-10-30, Informational) has services describe their commands and events through a manifest at \"/.well-known/best\". None of them is a WG document, and none is counted among the discovery paths on the home page. Later revisions on the datatracker (read 2026-11-09): marketplace-discovery -04 (below), best-protocol -03 (2026-11-02, text read 2026-12-22, in which a service needs the manifest and at least one of commands, queries and events, which it chooses); index-federation is still at -01. Further individual drafts on the DAWN agenda for IETF 127 (agenda revision -07, 2026-11-06): draft-farrel-dawn-terminology-07 (2026-11-02; revision -09 of 2026-12-22, text read 2026-12-28, after -08 of 2026-12-10, defines in its body only terms in scope for DAWN and moves seven others, among them Registration, Registrar, Selection and Trust Indicator, to an appendix that it calls not normative; as in -08, the discovery mechanism needs a name-based index system and the wider discovery ecosystem is described in a separate document), \"terminology for Discovery of Agents With Names (DAWN)\"; draft-cui-dawn-mdi-model-02 (2026-11-02, after -01 of 2026-11-01; revision -04 of 2026-12-20, text read 2026-12-22, after -03 of 2026-11-19, is a protocol-independent information model of the Minimum Discoverable Information in which only a Name and at least one Endpoint are required, and an Endpoint leads to interaction, to a description such as a Capability Card, or to continued discovery at another service such as a directory); draft-seethiraju-dawn-dan-02 (2026-12-10, text read 2026-12-28, after -01 of 2026-10-30), DNS resource records AIDISCA and AIINDEX for agent discovery; the IANA registry lists the type values 265 (AIDISCA) and 266 (AIINDEX), an allocation that is not an adoption of the draft, and the draft still requests two new registries, for agent protocol values and for extension codes; and the three ARD drafts of 2026-10-30 (see `ard`). Revision -04 of marketplace-discovery (2026-12-14, text read in full 2026-12-28) keeps the well-known URI and treats only the catalogue location, the protocol versions and an optional DNS record as within the DAWN charter, with the signed catalogue as adjacent work; it adds checks against outdated catalogues, so that a withdrawn entry or price is not served again, and leaves payment and search out of scope. It also reports two services of unrelated parties whose catalogues verify under its signature profile, and says \"No implementation by another party is known to have been written from this document.\" Working group documents: none on 2026-10-23, none on 2026-11-02, none on 2026-11-09, none on 2026-11-23 (datatracker). The datatracker lists no draft-ietf-dawn document; every draft named in this entry is an individual Internet-Draft with no stream, and none has been adopted by the WG.",
  "committed_next": [
   {
-   "what": "Interim meeting or meetings in January or February 2027, favoured in a poll at the IETF 127 session; no date on the datatracker on 2026-11-23.",
-   "when": "undated",
-   "source": "https://datatracker.ietf.org/meeting/127/materials/polls-127-dawn-202611191630-00",
-   "class": "statement"
+   "what": "Virtual interim meetings on 2027-01-26 and 2027-02-17, 15:00 to 17:00 UTC (datatracker, read 2026-12-28).",
+   "when": "2027-01-26",
+   "source": "https://datatracker.ietf.org/group/dawn/meetings/",
+   "class": "decision"
   },
   {
    "what": "Charter milestones (charter-ietf-dawn-01, group page read 2026-10-23): \"Optional submission of the DAWN terminology to the IESG for publication.\" and \"Optional submission of the DAWN Use Cases and Applicability document to the IESG for publication\", June 2027.",
@@ -53,19 +53,19 @@
   },
   {
    "url": "https://datatracker.ietf.org/doc/draft-zhang-dawn-agent-discovery-framework/",
-   "read": "2026-11-30",
+   "read": "2026-12-22",
    "class": "third-party"
   },
   {
    "url": "https://datatracker.ietf.org/doc/draft-moussa-dawn-gap-analysis/",
    "archived": "https://web.archive.org/web/20261014074953/https://datatracker.ietf.org/doc/draft-moussa-dawn-gap-analysis/",
-   "read": "2026-10-23",
+   "read": "2026-12-22",
    "class": "third-party"
   },
   {
    "url": "https://datatracker.ietf.org/doc/draft-kay-dawn-use-cases/",
    "archived": "https://web.archive.org/web/20261014075034/https://datatracker.ietf.org/doc/draft-kay-dawn-use-cases/",
-   "read": "2026-11-23",
+   "read": "2026-12-22",
    "class": "third-party"
   },
   {
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://datatracker.ietf.org/doc/draft-jakab-dawn-agent-discovery-mdns/",
-   "read": "2026-11-02",
+   "read": "2026-12-22",
    "class": "third-party"
   },
   {
@@ -180,7 +180,7 @@
   },
   {
    "url": "https://datatracker.ietf.org/doc/draft-king-dawn-requirements/",
-   "read": "2026-11-02",
+   "read": "2026-12-22",
    "class": "third-party"
   },
   {
@@ -207,6 +207,76 @@
    "url": "https://datatracker.ietf.org/meeting/127/materials/polls-127-dawn-202611191630-00",
    "read": "2026-11-23",
    "class": "decision"
+  },
+  {
+   "url": "https://www.ietf.org/archive/id/draft-cui-dawn-mdi-model-04.txt",
+   "read": "2026-12-22",
+   "class": "third-party"
+  },
+  {
+   "url": "https://www.ietf.org/archive/id/draft-kay-dawn-use-cases-02.txt",
+   "read": "2026-12-22",
+   "class": "third-party"
+  },
+  {
+   "url": "https://www.ietf.org/archive/id/draft-farrel-dawn-terminology-08.txt",
+   "read": "2026-12-22",
+   "class": "third-party"
+  },
+  {
+   "url": "https://www.ietf.org/archive/id/draft-zhang-dawn-agent-discovery-framework-10.txt",
+   "read": "2026-12-22",
+   "class": "third-party"
+  },
+  {
+   "url": "https://www.ietf.org/archive/id/draft-zhangb-dawn-entity-mdi-01.txt",
+   "read": "2026-12-22",
+   "class": "third-party"
+  },
+  {
+   "url": "https://www.ietf.org/archive/id/draft-jakab-dawn-agent-discovery-mdns-01.txt",
+   "read": "2026-12-22",
+   "class": "third-party"
+  },
+  {
+   "url": "https://www.ietf.org/archive/id/draft-dinuzzo-best-protocol-03.txt",
+   "read": "2026-12-22",
+   "class": "third-party"
+  },
+  {
+   "url": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xml",
+   "read": "2026-12-28",
+   "class": "normative"
+  },
+  {
+   "url": "https://datatracker.ietf.org/group/dawn/meetings/",
+   "read": "2026-12-28",
+   "class": "decision"
+  },
+  {
+   "url": "https://www.ietf.org/archive/id/draft-yao-dawn-registrant-srp-00.txt",
+   "read": "2026-12-28",
+   "class": "third-party"
+  },
+  {
+   "url": "https://www.ietf.org/archive/id/draft-artamokhov-dawn-marketplace-discovery-04.txt",
+   "read": "2026-12-28",
+   "class": "third-party"
+  },
+  {
+   "url": "https://www.ietf.org/archive/id/draft-seethiraju-dawn-dan-02.txt",
+   "read": "2026-12-28",
+   "class": "third-party"
+  },
+  {
+   "url": "https://www.ietf.org/archive/id/draft-farrel-dawn-terminology-09.txt",
+   "read": "2026-12-28",
+   "class": "third-party"
+  },
+  {
+   "url": "https://www.ietf.org/archive/id/draft-farrel-dawn-discovery-context-01.txt",
+   "read": "2026-12-28",
+   "class": "third-party"
   },
   {
    "url": "https://datatracker.ietf.org/doc/draft-liu-dawn-verifiable-local-discovery/",
@@ -257,10 +327,10 @@
    "class": "third-party"
   }
  ],
- "verified": "2026-12-14",
+ "verified": "2026-12-28",
  "evidence": {
-  "read": "On 2026-12-14: the datatracker records of draft-farrel-dawn-terminology (-08 of 2026-12-10), draft-seethiraju-dawn-dan (-02 of 2026-12-10) and draft-liu-dawn-verifiable-local-discovery (-00 of 2026-12-08), revision and date only; the texts of these revisions were not read. On 2026-12-07: the datatracker API records of draft-zhangb-dawn-entity-mdi (-01 of 2026-12-07), revision and date only, the content of -01 not read, and of draft-farrel-dawn-discovery-context (-00 of 2026-12-04), and the text of draft-farrel-dawn-discovery-context-00 in full. On 2026-11-30: the datatracker API record of draft-zhang-dawn-agent-discovery-framework (-10 of 2026-11-23, no group), revision and date only; the content of -10 was not read. On 2026-11-23: the IETF 127 agenda of the group (agenda-127-dawn-09), the datatracker poll record of the session (polls-127-dawn-202611191630-00), the datatracker list of minutes and recordings (recording, no minutes), a datatracker search for interim meetings of the group from 2026-11-21 to 2027-01-31 (none), a name search for draft-ietf-dawn (none; the same search finds draft-ietf-agentproto-usecases-requirements-00, so it could have found one), and the datatracker records of draft-kay-dawn-use-cases (-02), draft-cui-dawn-mdi-model (-03) and draft-zhangb-dawn-entity-mdi (-00). On 2026-11-09: the approved charter page (the sentence in the boundary), the datatracker records of the drafts named above (revisions and dates), a name search for draft-ietf-dawn (none) and the DAWN agenda for IETF 127 (revision -07 of 2026-11-06). Not read: the Area Director's message \"About the DAWN charter\" of 2026-11-02 on the DAWN list (mailarchive.ietf.org is not read by this map); the boundary quotes the approved charter instead. On 2026-11-02: the datatracker records of draft-jakab-dawn-agent-discovery-mdns (-01), draft-king-dawn-requirements (-02) and a name search for draft-ietf-dawn (none); the texts of draft-artamokhov-dawn-marketplace-discovery-01, draft-artamokhov-dawn-index-federation-01 and draft-dinuzzo-best-protocol-02 (status, abstract, well-known URIs, implementation status). On 2026-10-26: the agenda of IETF 127 on the datatracker (agenda.json: day, time and room of the dawn session) and the meeting record (time zone America/Los_Angeles). On 2026-10-23: issue #18 on this map's repository, proposing the sentence on draft-jakab-dawn-agent-discovery-mdns-00, whose proposer wrote \"author, with Frank Brockners; both employed by Cisco. Frank Brockners became a DAWN WG chair on 2026-10-22.\"; the datatracker page of that draft (title, revision, date, expiry, authors, abstract). On 2026-10-23: the datatracker group page and group history of dawn, the charter page (charter-ietf-dawn-01, approved, text in full) and the charter history; the datatracker pages of the four other drafts named in the relevance, draft-jimenez-dawn-discovery-landscape, draft-zhang-dawn-agent-discovery-framework, draft-moussa-dawn-gap-analysis and draft-kay-dawn-use-cases (revision, date, state, stream) and a name search for \"dawn\" (no draft-ietf-dawn document). On 2026-10-16: the datatracker page and the text of draft-zhang-dawn-agent-discovery-framework-07 (individual, no stream); the two-layer federated architecture is in the text. On 2026-10-14: the datatracker charter page and the ballot page of charter-ietf-dawn-00-10 (summary, positions) and the WG Review announcement (chairs). The datatracker charter, WG and charter history pages, the WG Review announcement on ietf-announce and the ietf-announce list up to 2026-10-12, and the DAWN list message of 2026-10-12 to the IESG, read 2026-10-13. The ballot and list messages of the dawn list from 2026-09-24 to 2026-10-07 (39 messages, read without quoted replies), read 2026-10-08. Charter 00-08 text, ballot and history pages, read 2026-10-03; the dawn list, 2026-08-01 to 2026-10-02 (200 messages, read without quoted replies).",
-  "not_read": "Ballot comments and positions beyond the summary and the count of positions, the ietf-announce messages after 2026-10-12, the DAWN list messages of 2026-10-10 to 2026-10-12 other than the one cited. Inline replies by the AD inside quoted text, list text of 00-08, charter drafts repository; after 2026-10-05: whether the non-WG list was created and under which name.",
+  "read": "On 2026-12-28: the texts of draft-farrel-dawn-discovery-context-01 and draft-farrel-dawn-terminology-09 and draft-seethiraju-dawn-dan-02, compared with the revision before each; the texts of draft-artamokhov-dawn-marketplace-discovery-04 and draft-yao-dawn-registrant-srp-00 in full; the IANA registry of DNS resource record types (values 265 and 266); the meetings page of the group. The status was not read again, so status_as_of is unchanged. On 2026-12-22: the datatracker API records of the drafts named in this entry (revision, date, expiry, state; draft-king-dawn-requirements still -02, draft-moussa-dawn-gap-analysis expired on 2026-12-14), and the texts, each compared with the revision the entry rested on: draft-cui-dawn-mdi-model-04 in full; draft-farrel-dawn-terminology-08 in full against -07; draft-kay-dawn-use-cases-02 (abstract, the ARD passage of the broadcast scenario, the new scenarios of section 5, and a text search for ARD, catalogue, commerce and booking terms against -01); draft-jakab-dawn-agent-discovery-mdns-01 (abstract, sections 6.2, 7.1 and 8.2, the list of changes since -00, and a text search for catalog, shop and payment); draft-dinuzzo-best-protocol-03 (abstract, introduction, capability tiers, name resolution, compared paragraph by paragraph with -02); draft-zhang-dawn-agent-discovery-framework-10 (abstract and section headings against -07, and a text search for two-layer, catalog, ARD and commerce); draft-zhangb-dawn-entity-mdi-01 (abstract, section headings, sections 5.2, 6.3 and 7.3). The sentences on draft-artamokhov drafts and on draft-seethiraju-dawn-dan were not read again. On 2026-12-14: the datatracker records of draft-farrel-dawn-terminology (-08 of 2026-12-10), draft-seethiraju-dawn-dan (-02 of 2026-12-10) and draft-liu-dawn-verifiable-local-discovery (-00 of 2026-12-08), revision and date only; the texts of these revisions were not read. On 2026-12-07: the datatracker API records of draft-zhangb-dawn-entity-mdi (-01 of 2026-12-07), revision and date only, the content of -01 not read, and of draft-farrel-dawn-discovery-context (-00 of 2026-12-04), and the text of draft-farrel-dawn-discovery-context-00 in full. On 2026-11-30: the datatracker API record of draft-zhang-dawn-agent-discovery-framework (-10 of 2026-11-23, no group), revision and date only; the content of -10 was not read. On 2026-11-23: the IETF 127 agenda of the group (agenda-127-dawn-09), the datatracker poll record of the session (polls-127-dawn-202611191630-00), the datatracker list of minutes and recordings (recording, no minutes), a datatracker search for interim meetings of the group from 2026-11-21 to 2027-01-31 (none), a name search for draft-ietf-dawn (none; the same search finds draft-ietf-agentproto-usecases-requirements-00, so it could have found one), and the datatracker records of draft-kay-dawn-use-cases (-02), draft-cui-dawn-mdi-model (-03) and draft-zhangb-dawn-entity-mdi (-00). On 2026-11-09: the approved charter page (the sentence in the boundary), the datatracker records of the drafts named above (revisions and dates), a name search for draft-ietf-dawn (none) and the DAWN agenda for IETF 127 (revision -07 of 2026-11-06). Not read: the Area Director's message \"About the DAWN charter\" of 2026-11-02 on the DAWN list (mailarchive.ietf.org is not read by this map); the boundary quotes the approved charter instead. On 2026-11-02: the datatracker records of draft-jakab-dawn-agent-discovery-mdns (-01), draft-king-dawn-requirements (-02) and a name search for draft-ietf-dawn (none); the texts of draft-artamokhov-dawn-marketplace-discovery-01, draft-artamokhov-dawn-index-federation-01 and draft-dinuzzo-best-protocol-02 (status, abstract, well-known URIs, implementation status). On 2026-10-26: the agenda of IETF 127 on the datatracker (agenda.json: day, time and room of the dawn session) and the meeting record (time zone America/Los_Angeles). On 2026-10-23: issue #18 on this map's repository, proposing the sentence on draft-jakab-dawn-agent-discovery-mdns-00, whose proposer wrote \"author, with Frank Brockners; both employed by Cisco. Frank Brockners became a DAWN WG chair on 2026-10-22.\"; the datatracker page of that draft (title, revision, date, expiry, authors, abstract). On 2026-10-23: the datatracker group page and group history of dawn, the charter page (charter-ietf-dawn-01, approved, text in full) and the charter history; the datatracker pages of the four other drafts named in the relevance, draft-jimenez-dawn-discovery-landscape, draft-zhang-dawn-agent-discovery-framework, draft-moussa-dawn-gap-analysis and draft-kay-dawn-use-cases (revision, date, state, stream) and a name search for \"dawn\" (no draft-ietf-dawn document). On 2026-10-16: the datatracker page and the text of draft-zhang-dawn-agent-discovery-framework-07 (individual, no stream); the two-layer federated architecture is in the text. On 2026-10-14: the datatracker charter page and the ballot page of charter-ietf-dawn-00-10 (summary, positions) and the WG Review announcement (chairs). The datatracker charter, WG and charter history pages, the WG Review announcement on ietf-announce and the ietf-announce list up to 2026-10-12, and the DAWN list message of 2026-10-12 to the IESG, read 2026-10-13. The ballot and list messages of the dawn list from 2026-09-24 to 2026-10-07 (39 messages, read without quoted replies), read 2026-10-08. Charter 00-08 text, ballot and history pages, read 2026-10-03; the dawn list, 2026-08-01 to 2026-10-02 (200 messages, read without quoted replies).",
+  "not_read": "The texts of draft-artamokhov-dawn-marketplace-discovery-02 and -03 (2026-12-28). The parts of draft-kay-dawn-use-cases-02, draft-jakab-dawn-agent-discovery-mdns-01, draft-zhang-dawn-agent-discovery-framework-10 and draft-zhangb-dawn-entity-mdi-01 not named under read (2026-12-22). Ballot comments and positions beyond the summary and the count of positions, the ietf-announce messages after 2026-10-12, the DAWN list messages of 2026-10-10 to 2026-10-12 other than the one cited. Inline replies by the AD inside quoted text, list text of 00-08, charter drafts repository; after 2026-10-05: whether the non-WG list was created and under which name.",
   "not_found": "Not found in the 200 messages, 2026-10-03: AI Catalog."
  },
  "open_proposals": [
@@ -273,16 +343,16 @@
    "archived": "https://web.archive.org/web/20261014084948/https://mailarchive.ietf.org/arch/msg/dawn/fsJ8oAdR8rpNPhCj6LP9sspbxBA"
   },
   {
-   "what": "Individual draft draft-zhangb-dawn-entity-mdi, \"Generalizing the DAWN MDI for All Entity Types\" (-01, 2026-12-07; -00 of 2026-11-15); title and datatracker record only, text not read, and the content of -01 not read.",
+   "what": "Individual draft draft-zhangb-dawn-entity-mdi, \"Generalizing the DAWN MDI for All Entity Types\" (-01, 2026-12-07; -00 of 2026-11-15; text of -01 read 2026-12-22): a common model for agents, catalogs, services and models, in which Name and Endpoint are the minimum and Entity Type is required for every entity that is not an agent; its catalog profile gives a DNS-AID example in which the organisational index of a domain points to a catalog at the well-known suffix ard.json.",
    "author": "Bin Zhang",
    "date": "2026-12-07",
    "state": "draft",
    "url": "https://datatracker.ietf.org/doc/draft-zhangb-dawn-entity-mdi/"
   },
   {
-   "what": "Individual draft draft-farrel-dawn-discovery-context-00, \"AI Resource Discovery in Context\" (Informational): an abstract functional model of the discovery ecosystem around DAWN (identity, publication, locating catalogs, search, discovery lookup, reading further information, capability exchange), which puts the search of a catalog by capability outside DAWN scope; it says it \"is not intended for adoption by any working group or later publication as an RFC\" (text read 2026-12-07).",
+   "what": "Individual draft draft-farrel-dawn-discovery-context-01, \"AI Resource Discovery in Context\" (Informational): an abstract functional model of the discovery ecosystem around DAWN (identity, publication, locating catalogs, search, discovery lookup, reading further information, capability exchange), which puts the search of a catalog by capability outside DAWN scope; it says it \"is not intended for adoption by any working group or later publication as an RFC\" (text read 2026-12-28). Revision -01 (2026-12-24, after -00 of 2026-12-04) adds the local network case, in which there is no catalog and the lookup is a broadcast query answered by available agents that match it.",
    "author": "Adrian Farrel, Jim Mozley",
-   "date": "2026-12-04",
+   "date": "2026-12-24",
    "state": "draft",
    "url": "https://datatracker.ietf.org/doc/draft-farrel-dawn-discovery-context/"
   },
@@ -292,9 +362,16 @@
    "date": "2026-12-08",
    "state": "draft",
    "url": "https://datatracker.ietf.org/doc/draft-liu-dawn-verifiable-local-discovery/"
+  },
+  {
+   "what": "Individual draft draft-yao-dawn-registrant-srp-00 (Informational, text read 2026-12-28): the holder of a domain name points a CNAME record at a zone run by its registry or registrar, where the agent registers its DNS-SD records with SRP; the registry or registrar has to verify that the requester holds the domain, and the draft does not specify how.",
+   "author": "Jiankang Yao",
+   "date": "2026-12-08",
+   "state": "draft",
+   "url": "https://datatracker.ietf.org/doc/draft-yao-dawn-registrant-srp/"
   }
  ],
  "url": "https://frmoretto.github.io/agentic-standards-map/entries/ietf-dawn.html",
- "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/cd1c6171c275f3f54f061288103d5f722d33cc68/entries/ietf-dawn.yaml",
+ "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/c0d060fc526d334870aa3f1fb7aa06373f1cac15/entries/ietf-dawn.yaml",
  "licence": "https://creativecommons.org/licenses/by/4.0/"
 }

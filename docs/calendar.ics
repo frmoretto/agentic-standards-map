@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Agentic standards map: calendar
 X-WR-CALDESC:This calendar lists dated public events of the 60 days from 20
- 26-12-21 declared by the venues\; charter milestones are listed in the ent
+ 26-12-28 declared by the venues\; charter milestones are listed in the ent
  ries only\, and GitHub milestone due dates and release estimates of third 
  parties are not listed. Individual draft expiries\, when listed\, are mark
  ed as such: they are not commitments of a venue (none is listed in this ve
@@ -13,7 +13,7 @@ X-WR-CALDESC:This calendar lists dated public events of the 60 days from 20
  nue for later changes.
 BEGIN:VEVENT
 UID:w3c-digital-policy-wg-2027-01-13-0.agentic-standards-map.invalid
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:W3C: end of the Advisory Committee review of the proposed Digital P
@@ -27,7 +27,7 @@ URL:https://frmoretto.github.io/agentic-standards-map/entries/w3c-digital-p
 END:VEVENT
 BEGIN:VEVENT
 UID:w3c-agenticweb-wg-2027-01-15-1.agentic-standards-map.invalid
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:W3C: end of the Advisory Committee review of the proposed Agentic W
@@ -40,7 +40,7 @@ URL:https://frmoretto.github.io/agentic-standards-map/entries/w3c-agenticwe
 END:VEVENT
 BEGIN:VEVENT
 UID:ietf-dawn-2027-01-26-2.agentic-standards-map.invalid
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:IETF DAWN: virtual interim meeting
@@ -51,7 +51,7 @@ URL:https://frmoretto.github.io/agentic-standards-map/entries/ietf-dawn.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:ietf-aipref-2027-02-01-3.agentic-standards-map.invalid
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270205
 SUMMARY:IETF AIPREF: interim meeting in eight sessions\, two a day\, 00:15 
@@ -64,7 +64,7 @@ URL:https://frmoretto.github.io/agentic-standards-map/entries/ietf-aipref.h
 END:VEVENT
 BEGIN:VEVENT
 UID:ietf-dawn-2027-02-17-4.agentic-standards-map.invalid
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:IETF DAWN: virtual interim meeting

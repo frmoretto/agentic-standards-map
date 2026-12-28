@@ -59,6 +59,11 @@
    "class": "decision"
   },
   {
+   "url": "https://github.com/Agent-Card/ai-catalog/pull/137",
+   "read": "2026-12-28",
+   "class": "third-party"
+  },
+  {
    "url": "https://github.com/Agent-Card/ai-catalog/pull/77",
    "archived": "https://web.archive.org/web/20261015051716/https://github.com/Agent-Card/ai-catalog/pull/77",
    "read": "2026-10-03",
@@ -91,17 +96,18 @@
  "overlaps": [
   "ard",
   "a2a-discovery",
-  "mcp-server-card"
+  "mcp-server-card",
+  "agent-skills"
  ],
  "seams": [
   "S1",
   "S2"
  ],
- "verified": "2026-11-30",
+ "verified": "2026-12-28",
  "evidence": {
-  "read": "On 2026-11-30, through gh: release v0.9.0 (published 2026-11-22, target main, not marked as a pre-release) and its notes in full; the comment of the author of this map on issue #149 (2026-11-28). The README and ADR-0030 were not read again. On 2026-11-23: PR #131 (title, merge time, files), ADR-0028 \"open-catalog-and-entry-objects\" on main (status, date, consumer rules, the JSON-LD paragraph) and commit 8576e6b (2026-11-06), which sets its status; issue #59 (state, close event, closing comment), PRs #137 (closed unmerged on 2026-11-12, \"Superseded by\" #138) and #138 (merged 2026-11-18, files), and the status line of ADR-0030 on main. The adr folder on main holds two files numbered 0028; the one cited is open-catalog-and-entry-objects. On 2026-11-09: the state of PRs #91 and #117 and of issue #59 (thread to 2026-11-05). On 2026-10-13: the README and GOVERNANCE.md of main, the head of main, the list of ADR files, the state of PRs #91, #110, #117, #119 and issues #46, #59, #83, #86, #101, #114. Repository items read in full; on main, README, governance files, ADR-0011, 0017, 0021, docs/implementations.md, specification by keyword. Status as written in version 1.5, kept verbatim as the record of earlier readings: \"issue #59 (urn:air naming) is open, with participants agreeing in the thread on 2026-11-05 to use \";\".\".",
+  "read": "On 2026-12-28: through gh, PR #137 (closing comment), only to correct the quotation marks around its wording; the outer quotation marks of two records of earlier text were removed. The status was not read again. On 2026-11-30, through gh: release v0.9.0 (published 2026-11-22, target main, not marked as a pre-release) and its notes in full; the comment of the author of this map on issue #149 (2026-11-28). The README and ADR-0030 were not read again. On 2026-11-23: PR #131 (title, merge time, files), ADR-0028 \"open-catalog-and-entry-objects\" on main (status, date, consumer rules, the JSON-LD paragraph) and commit 8576e6b (2026-11-06), which sets its status; issue #59 (state, close event, closing comment), PRs #137 (closed unmerged on 2026-11-12, as superseded by #138) and #138 (merged 2026-11-18, files), and the status line of ADR-0030 on main. The adr folder on main holds two files numbered 0028; the one cited is open-catalog-and-entry-objects. On 2026-11-09: the state of PRs #91 and #117 and of issue #59 (thread to 2026-11-05). On 2026-10-13: the README and GOVERNANCE.md of main, the head of main, the list of ADR files, the state of PRs #91, #110, #117, #119 and issues #46, #59, #83, #86, #101, #114. Repository items read in full; on main, README, governance files, ADR-0011, 0017, 0021, docs/implementations.md, specification by keyword. Status as written in version 1.5, kept verbatim as the record of earlier readings: issue #59 (urn:air naming) is open, with participants agreeing in the thread on 2026-11-05 to use \";\".",
   "not_read": "The Google document linked in PR #77, recordings, the Discord, other ADR files, the password-protected meeting page.",
-  "not_found": "Not found in the items (2026-10-03): commerce, seller, GTIN. Removed from committed_next on 2026-11-23, as issue #59 was closed: \"Technical Steering Committee (TSC) vote on the urn:air naming (issue #59): \"We may require a TSC vote to move forward.\"\" (undated, source https://github.com/Agent-Card/ai-catalog/issues/59)."
+  "not_found": "Not found in the items (2026-10-03): commerce, seller, GTIN. Removed from committed_next on 2026-11-23, as issue #59 was closed: Technical Steering Committee (TSC) vote on the urn:air naming (issue #59): \"We may require a TSC vote to move forward.\" (undated, source https://github.com/Agent-Card/ai-catalog/issues/59)."
  },
  "open_proposals": [
   {
@@ -154,6 +160,6 @@
   }
  ],
  "url": "https://frmoretto.github.io/agentic-standards-map/entries/lf-ai-catalog.html",
- "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/cd1c6171c275f3f54f061288103d5f722d33cc68/entries/lf-ai-catalog.yaml",
+ "source_url": "https://github.com/frmoretto/agentic-standards-map/blob/c0d060fc526d334870aa3f1fb7aa06373f1cac15/entries/lf-ai-catalog.yaml",
  "licence": "https://creativecommons.org/licenses/by/4.0/"
 }
